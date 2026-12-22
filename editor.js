@@ -1,6 +1,6 @@
 /* global JSZip */
 /**
- * Civic Crafts — Two-Bucket Visual Campaign Editor
+ * Civic Crafts — Two-Bucket Visual Campaign Editor (Per-File Non-Destructive Exports)
  * 100% client-side JavaScript. Auto-resizes images with HTML5 <canvas>
  * and exports a repo-relative .zip bundle via JSZip.
  */
@@ -43,9 +43,10 @@
   let campaignIndex = { default: "", campaigns: [] };
   let nextItemId = 1;
 
-  // Bucket 1: [{ uid, filename, caption, blob, previewUrl, sizeBytes, resized }]
+  // Bucket 1: [{ uid, filename, caption, blob, previewUrl, sizeBytes, resized, isNew }]
   let images = [];
-  // Bucket 2: [{ uid, label, text }]
+
+  // Bucket 2: [{ uid, file, editFilename, isNew, originalLabel, originalText, label, text }]
   let prompts = [];
 
   /* ------------------------------------------------------------------ *
@@ -73,6 +74,50 @@
   function formatKB(bytes) {
     const kb = Math.max(1, Math.round((bytes || 0) / 1024));
     return `${kb} KB`;
+  }
+
+  function randomHex4() {
+    if (window.crypto && typeof window.crypto.getRandomValues === "function") {
+      const arr = new Uint16Array(1);
+      window.crypto.getRandomValues(arr);
+      return arr[0].toString(16).padStart(4, "0");
+    }
+    return Math.floor(Math.random() * 0x10000)
+      .toString(16)
+      .padStart(4, "0");
+  }
+
+  function makeNewPromptFilename() {
+    const now = new Date();
+    const yyyy = String(now.getFullYear());
+    const mm = String(now.getMonth() + 1).padStart(2, "0");
+    const dd = String(now.getDate()).padStart(2, "0");
+    const hh = String(now.getHours()).padStart(2, "0");
+    const mi = String(now.getMinutes()).padStart(2, "0");
+    return `${yyyy}${mm}${dd}-${hh}${mi}-${randomHex4()}.json`;
+  }
+
+  function makeEditPromptFilename(originalFile) {
+    const stem = String(originalFile || "prompt").replace(/\.json$/i, "");
+    return `${stem}--edit-${randomHex4()}.json`;
+  }
+
+  function isPromptEdited(item) {
+    if (item.isNew) return false;
+    return item.label.trim() !== item.originalLabel.trim() || item.text.trim() !== item.originalText.trim();
+  }
+
+  function createNewPromptItem() {
+    return {
+      uid: nextItemId++,
+      file: makeNewPromptFilename(),
+      editFilename: null,
+      isNew: true,
+      originalLabel: "",
+      originalText: "",
+      label: "",
+      text: "",
+    };
   }
 
   function uniqueJpgFilename(originalName) {
@@ -127,7 +172,7 @@
       slugManuallyEdited = false;
       revokeAllPreviews();
       images = [];
-      prompts = [{ uid: nextItemId++, label: "", text: "" }];
+      prompts = [createNewPromptItem()];
       titleInput.value = "";
       slugInput.value = "";
       descInput.value = "";
@@ -236,7 +281,7 @@
         }
       });
 
-      // Fetch each existing image into memory as a Blob so preview & zip export include it
+      // Fetch each existing image into memory as a Blob for preview
       const loadedImages = await Promise.all(
         cardEntries.map(async (card) => {
           const imgUrl = `${entry.path}/images/${card.file}`;
@@ -253,6 +298,7 @@
               previewUrl,
               sizeBytes: blob.size,
               resized: false,
+              isNew: false,
             };
           } catch (_e) {
             return null;
@@ -264,11 +310,21 @@
       images = loadedImages.filter(Boolean);
 
       const loadedPrompts = Array.isArray(data.prompts) ? data.prompts : [];
-      prompts = loadedPrompts.map((p) => ({
-        uid: nextItemId++,
-        label: String((p && p.label) || ""),
-        text: String((p && p.text) || ""),
-      }));
+      prompts = loadedPrompts.map((p) => {
+        const label = String((p && p.label) || "");
+        const text = String((p && p.text) || "");
+        const sourceFile = String((p && p.file) || "").trim();
+        return {
+          uid: nextItemId++,
+          file: sourceFile || makeNewPromptFilename(),
+          editFilename: null,
+          isNew: !sourceFile,
+          originalLabel: label,
+          originalText: text,
+          label,
+          text,
+        };
+      });
 
       renderImages();
       renderPrompts();
@@ -363,6 +419,7 @@
           previewUrl,
           sizeBytes: blob.size,
           resized: wasScaled,
+          isNew: true,
         });
         addedCount += 1;
       } catch (err) {
@@ -437,8 +494,29 @@
   }
 
   /* ------------------------------------------------------------------ *
-   * Bucket 2: Canned Responses
+   * Bucket 2: Canned Responses (Per-File Tracking & Edit Badges)
    * ------------------------------------------------------------------ */
+  function syncPromptBadge(item, badgeEl) {
+    if (item.isNew) {
+      badgeEl.textContent = "New message";
+      badgeEl.className = "prompt-status-badge is-new";
+      badgeEl.hidden = false;
+      return;
+    }
+
+    if (isPromptEdited(item)) {
+      if (!item.editFilename) {
+        item.editFilename = makeEditPromptFilename(item.file);
+      }
+      badgeEl.textContent = "Edited copy — original kept safe";
+      badgeEl.className = "prompt-status-badge is-edited";
+      badgeEl.hidden = false;
+    } else {
+      item.editFilename = null;
+      badgeEl.hidden = true;
+    }
+  }
+
   function renderPrompts() {
     promptsList.innerHTML = "";
     emptyPromptsMsg.hidden = prompts.length > 0;
@@ -450,9 +528,18 @@
       const topRow = document.createElement("div");
       topRow.className = "prompt-card-top";
 
+      const headingWrap = document.createElement("div");
+      headingWrap.className = "prompt-heading-wrap";
+
       const heading = document.createElement("span");
       heading.className = "prompt-number";
       heading.textContent = `Message #${index + 1}`;
+
+      const statusBadge = document.createElement("span");
+      statusBadge.className = "prompt-status-badge";
+      syncPromptBadge(item, statusBadge);
+
+      headingWrap.append(heading, statusBadge);
 
       const removeBtn = document.createElement("button");
       removeBtn.type = "button";
@@ -463,7 +550,7 @@
         renderPrompts();
       });
 
-      topRow.append(heading, removeBtn);
+      topRow.append(headingWrap, removeBtn);
 
       const labelGroup = document.createElement("div");
       labelGroup.className = "form-group";
@@ -482,6 +569,7 @@
       labelInput.placeholder = "e.g. Focus on legacy debt";
       labelInput.addEventListener("input", () => {
         item.label = labelInput.value;
+        syncPromptBadge(item, statusBadge);
       });
 
       labelGroup.append(labelTitle, labelInput);
@@ -514,6 +602,7 @@
         item.text = textarea.value;
         counter.textContent = `${item.text.length} / ${SOFT_CHAR_LIMIT}`;
         counter.classList.toggle("is-over", item.text.length > SOFT_CHAR_LIMIT);
+        syncPromptBadge(item, statusBadge);
       });
 
       textGroup.append(textHeader, textarea);
@@ -524,7 +613,7 @@
   }
 
   /* ------------------------------------------------------------------ *
-   * Export Repo-Relative .zip Bundle (JSZip)
+   * Export Repo-Relative .zip Bundle (JSZip — Non-Destructive)
    * ------------------------------------------------------------------ */
   async function handleDownloadBundle() {
     setStatus(exportStatus, "");
@@ -551,51 +640,106 @@
     }
 
     if (!slug) {
-      setStatus(exportStatus, "Please enter a simple Folder Name (letters, numbers, or dashes) before downloading.", "is-error");
+      setStatus(
+        exportStatus,
+        "Please enter a simple Folder Name (letters, numbers, or dashes) before downloading.",
+        "is-error"
+      );
       slugInput.focus();
       return;
     }
 
     slugInput.value = slug;
 
-    const cardLabels = {};
-    images.forEach((img) => {
-      cardLabels[img.filename] = (img.caption || "").trim() || humanizeFilename(img.filename);
-    });
+    const baseFolder = `campaigns/${slug}`;
+    const zip = new JSZip();
+    let exportedCount = 0;
 
-    const cleanPrompts = prompts
-      .map((p) => ({
-        label: (p.label || "").trim(),
-        text: (p.text || "").trim(),
-      }))
-      .filter((p) => p.label || p.text)
-      .map((p, idx) => ({
-        label: p.label || `Starter Message ${idx + 1}`,
-        text: p.text,
-      }));
+    if (mode === "new") {
+      // Create New Campaign mode: starter campaign.json + all images + all prompts/*.json
+      const cardLabels = {};
+      images.forEach((img) => {
+        cardLabels[img.filename] = (img.caption || "").trim() || humanizeFilename(img.filename);
+      });
 
-    const campaignPayload = {
-      id: slug,
-      title,
-      description,
-      cardLabels,
-      prompts: cleanPrompts,
-    };
+      const starterCampaign = {
+        id: slug,
+        title,
+        description,
+        cardLabels,
+      };
+      zip.file(`${baseFolder}/campaign.json`, JSON.stringify(starterCampaign, null, 2) + "\n");
+      exportedCount += 1;
+
+      for (const img of images) {
+        zip.file(`${baseFolder}/images/${img.filename}`, img.blob);
+        exportedCount += 1;
+      }
+
+      prompts.forEach((p, idx) => {
+        const cleanLabel = (p.label || "").trim();
+        const cleanText = (p.text || "").trim();
+        if (!cleanLabel && !cleanText) return;
+
+        const filename = p.file || makeNewPromptFilename();
+        const promptPayload = {
+          label: cleanLabel || `Starter Message ${idx + 1}`,
+          text: cleanText,
+        };
+        zip.file(`${baseFolder}/prompts/${filename}`, JSON.stringify(promptPayload, null, 2) + "\n");
+        exportedCount += 1;
+      });
+    } else {
+      // Edit Existing Campaign mode: ONLY new/resized images and new or edited prompts/*.json
+      // Never overwrite campaign.json so unzipping cannot clobber other contributors' work.
+      const newImages = images.filter((img) => img.isNew);
+      for (const img of newImages) {
+        zip.file(`${baseFolder}/images/${img.filename}`, img.blob);
+        exportedCount += 1;
+      }
+
+      prompts.forEach((p, idx) => {
+        const cleanLabel = (p.label || "").trim();
+        const cleanText = (p.text || "").trim();
+        if (!cleanLabel && !cleanText) return;
+
+        if (p.isNew) {
+          const filename = p.file || makeNewPromptFilename();
+          const promptPayload = {
+            label: cleanLabel || `Starter Message ${idx + 1}`,
+            text: cleanText,
+          };
+          zip.file(`${baseFolder}/prompts/${filename}`, JSON.stringify(promptPayload, null, 2) + "\n");
+          exportedCount += 1;
+        } else if (isPromptEdited(p)) {
+          if (!p.editFilename) {
+            p.editFilename = makeEditPromptFilename(p.file);
+          }
+          const promptPayload = {
+            label: cleanLabel || `Starter Message ${idx + 1}`,
+            text: cleanText,
+            replaces: p.file,
+          };
+          zip.file(`${baseFolder}/prompts/${p.editFilename}`, JSON.stringify(promptPayload, null, 2) + "\n");
+          exportedCount += 1;
+        }
+      });
+
+      if (exportedCount === 0) {
+        setStatus(
+          exportStatus,
+          "No new pictures or message changes to export yet! Add a picture, edit a message, or add a new message first.",
+          "is-warning"
+        );
+        return;
+      }
+    }
 
     downloadBundleBtn.disabled = true;
     const originalLabel = downloadBundleBtn.textContent;
     downloadBundleBtn.textContent = "Packing your zip bundle...";
 
     try {
-      const zip = new JSZip();
-      const baseFolder = `campaigns/${slug}`;
-
-      zip.file(`${baseFolder}/campaign.json`, JSON.stringify(campaignPayload, null, 2) + "\n");
-
-      for (const img of images) {
-        zip.file(`${baseFolder}/images/${img.filename}`, img.blob);
-      }
-
       const zipBlob = await zip.generateAsync({ type: "blob" });
       const bundleFilename = `${slug}-bundle.zip`;
 
@@ -610,7 +754,11 @@
 
       downloadedFilenameEl.textContent = bundleFilename;
       postDownloadBox.hidden = false;
-      setStatus(exportStatus, `Downloaded ${bundleFilename}!`, "is-success");
+      setStatus(
+        exportStatus,
+        `Downloaded ${bundleFilename} (${exportedCount} file${exportedCount === 1 ? "" : "s"} packed)!`,
+        "is-success"
+      );
     } catch (err) {
       setStatus(
         exportStatus,
@@ -686,7 +834,7 @@
     });
 
     addPromptBtn.addEventListener("click", () => {
-      const newPrompt = { uid: nextItemId++, label: "", text: "" };
+      const newPrompt = createNewPromptItem();
       prompts.push(newPrompt);
       renderPrompts();
       const inputEl = document.getElementById(`prompt-label-${newPrompt.uid}`);

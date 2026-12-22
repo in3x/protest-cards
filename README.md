@@ -14,7 +14,9 @@ A zero-backend, zero-build-step static web app that runs **100% locally in the b
 - `build-campaigns.py` — Zero-network Python 3 script that scans `campaigns/*/campaign.json` and rebuilds `campaigns/index.json`
 - `build-data.py` — Standalone Python 3 script (network) that refreshes `data/zip-districts.json` and `data/legislators.json`
 - `campaigns/index.json` — Generated campaign index
-- `campaigns/<id>/campaign.json` & `campaigns/<id>/images/` — Per-campaign metadata, starter prompts, and cartoon artwork
+- `campaigns/<id>/campaign.json` — Campaign metadata (`id`, `title`, `description`, `cardLabels`) plus compiled `cards` and `prompts` arrays written by `build-campaigns.py`
+- `campaigns/<id>/images/` — Per-campaign cartoon artwork
+- `campaigns/<id>/prompts/*.json` — Individual per-file starter prompts (source of truth)
 - `data/zip-districts.json` & `data/legislators.json` — Static congressional lookup datasets
 
 ## Running Locally
@@ -29,24 +31,39 @@ Then open <http://localhost:8000> (or <http://localhost:8000/editor.html> for th
 
 ## Managing Campaigns (`build-campaigns.py`)
 
-Whenever you add or edit a campaign under `campaigns/`, rebuild `campaigns/index.json` locally (**no network required**, never touches `data/`):
+Whenever you add or edit a campaign under `campaigns/`, run the zero-network compiler (**no network required**, never touches `data/`):
 
 ```bash
 python3 build-campaigns.py
 ```
+
+This compiles `campaigns/<id>/prompts/*.json` and `campaigns/<id>/images/` into each campaign's `campaign.json` and rebuilds `campaigns/index.json`.
+
+### Per-File Prompts & Non-Destructive Edits
+
+Each starter message lives in its own JSON file under `campaigns/<id>/prompts/` using a unique timestamped filename (`<YYYYMMDD-HHMM>-<4hex>.json`), so multiple contributors can add prompts at the same time without merge conflicts or overwriting each other's files.
+
+When a contributor edits an existing prompt in `editor.html`:
+
+- It is exported under a **new** filename (`<original-stem>--edit-<4hex>.json`) with a `"replaces": "<original-filename>"` field rather than overwriting the original file.
+- Both files remain on disk in `campaigns/<id>/prompts/` until the maintainer reviews them.
+- Running `python3 build-campaigns.py` excludes the superseded original from the compiled `campaign.json` (so the website shows no duplicates) and prints a `NOTE:` listing every replacement.
+- In **Edit Existing Campaign** mode, `editor.html` exports only new images and new/edited `prompts/*.json` files—never overwriting `campaign.json`.
 
 ### Applying a Downloaded Campaign `.zip` Bundle
 
 Contributors can create or edit a campaign visually in `editor.html` and click **Download Campaign Bundle (.zip)**. To publish a received `<campaign-id>-bundle.zip`:
 
 ```bash
-# 1. Unzip at the repository root (extracts into campaigns/<campaign-id>/)
+# 1. Unzip at the repository root (adds new files under campaigns/<campaign-id>/ without clobbering existing prompts)
 unzip <campaign-id>-bundle.zip
 
-# 2. Rebuild campaigns/index.json (zero network)
+# 2. (Optional) Inspect any --edit-*.json files under campaigns/<campaign-id>/prompts/
+
+# 3. Compile prompts & rebuild campaigns/index.json (zero network)
 python3 build-campaigns.py
 
-# 3. Commit and push
+# 4. Commit and push
 git add campaigns/
 git commit -m "Add/update campaign"
 git push

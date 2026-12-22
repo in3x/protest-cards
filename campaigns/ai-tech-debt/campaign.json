@@ -9,16 +9,41 @@
     "termite.jpg": "The Termite Inspection",
     "rug.jpg": "Sweeping It Under the Rug"
   },
+  "cards": [
+    {
+      "file": "barn-door.jpg",
+      "label": "Closing the Barn Door (40 Years Technical Debt)"
+    },
+    {
+      "file": "woodpecker.jpg",
+      "label": "Woodpecker & Civilization"
+    },
+    {
+      "file": "xray.jpg",
+      "label": "Diagnosing the Decades (X-Ray)"
+    },
+    {
+      "file": "termite.jpg",
+      "label": "The Termite Inspection"
+    },
+    {
+      "file": "rug.jpg",
+      "label": "Sweeping It Under the Rug"
+    }
+  ],
   "prompts": [
     {
+      "file": "20261222-0001-a1b2.json",
       "label": "Focus on legacy debt, not banning AI",
       "text": "As a constituent, I urge you to focus oversight on modernizing legacy infrastructure and fixing decades of technical debt—not blaming the AI tools that are exposing it."
     },
     {
+      "file": "20261222-0002-c3d4.json",
       "label": "Modernize aging infrastructure",
       "text": "Please prioritize funding and accountability for aging public and critical systems so we fix root causes rather than regulating the warning lights."
     },
     {
+      "file": "20261222-0003-e5f6.json",
       "label": "Short sign-off",
       "text": "Please fix the underlying systems instead of shooting the messenger.\n\nSincerely,\n[Your Name]"
     }

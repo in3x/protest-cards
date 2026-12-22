@@ -1138,10 +1138,41 @@ code {
   margin-bottom: 0.75rem;
 }
 
+.prompt-heading-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
 .prompt-number {
   font-size: 0.95rem;
   font-weight: 700;
   color: var(--accent);
+}
+
+.prompt-status-badge {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.18rem 0.58rem;
+  border-radius: 999px;
+}
+
+.prompt-status-badge[hidden] {
+  display: none;
+}
+
+.prompt-status-badge.is-edited {
+  background: var(--craft-amber-bg);
+  color: var(--craft-amber);
+  border: 1px solid var(--craft-amber-border);
+}
+
+.prompt-status-badge.is-new {
+  background: var(--success-bg);
+  color: var(--success);
+  border: 1px solid var(--success-border);
 }
 
 .btn-add-item {
