@@ -1,0 +1,71 @@
+# Project: Civic Crafts — Local PDF Postcard Generator
+
+## Goal
+Build a zero-backend, zero-build-step static web app that runs 100% locally in the user's browser. Users pick a political cartoon, enter a representative's district office address and a custom message, and download a print-ready 2-page US Letter PDF postcard (front + back) aligned for duplex printing or cutting and gluing onto thin cardboard (e.g., cereal boxes).
+
+No user text, addresses, or generated PDFs may ever be sent to a server.
+
+## Tech Stack & Constraints
+- **Files only (no npm, no bundler, no framework):**
+  - `index.html`
+  - `style.css`
+  - `app.js`
+  - `images/` (placeholder references for existing cartoon images)
+- **PDF Generation:** Use `jsPDF` loaded via CDN (`https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js`).
+- **Deploy Target:** Must work as plain static files on Cloudflare Pages or GitHub Pages (relative paths only).
+- **Keep it simple:** Total effort should stay small, readable, and easy to edit manually.
+
+## Required Features
+
+### 1. Card Selector (Front Artwork)
+Include a visual thumbnail/radio selector for the following images in `images/`:
+1. `barn-door.jpg` — "Closing the Barn Door (40 Years Technical Debt)"
+2. `woodpecker.jpg` — "Woodpecker & Civilization"
+3. `xray.jpg` — "Diagnosing the Decades (X-Ray)"
+4. `termite.jpg` — "The Termite Inspection"
+5. `rug.jpg` — "Sweeping It Under the Rug"
+6. `blank` — "Blank Template (Draw Your Own!)" — draws an empty framed border on the PDF front so kids/students can sketch their own cartoon.
+
+Gracefully handle missing image files during testing (show a clear label/placeholder box rather than crashing).
+
+### 2. Form Inputs
+- **Representative / Recipient Address:** Multi-line textarea (with a small helper link to `https://www.house.gov/representatives/find-your-representative` and `https://www.senate.gov/senators/senators-contact.htm` and a note to use local **district office** addresses).
+- **Sender Return Address:** Multi-line textarea (optional, top-left of the back).
+- **Custom Message:** Textarea with:
+  - Soft character limit of `420` characters and a live character counter.
+  - 2–3 clickable starter template buttons that populate the box (e.g., *"Focus on legacy debt, not banning AI tools"*, *"Modernize aging infrastructure"*, *"Short blank sign-off"*).
+- **Action Button:** `Download Print-Ready PDF`
+
+### 3. PDF Output Layout (`app.js`)
+Generate a **2-page US Letter (`8.5" × 11"`, portrait)** PDF using inches (`unit: 'in'`):
+- **Postcard Dimensions:** `6.0" wide × 4.25" tall` (standard USPS postcard ratio).
+- **Centering:** Center the postcard horizontally and vertically on **both** pages (`x = 1.25"`, `y = 3.375"`) so duplex printing lines up cleanly regardless of printer margin quirks.
+- **Crop Marks:** Draw light gray dashed outer border (`0.5pt`) and subtle corner trim/scissor marks outside the `6" × 4.25"` box.
+- **Page 1 (Front):**
+  - Place the selected cartoon image scaled to fit inside `5.8" × 4.05"` (preserving aspect ratio, centered inside the card).
+  - If `blank` is selected, draw a light dashed inner frame with a subtle caption at the bottom ("Draw your own message or cartoon here!").
+  - Margin note (outside the crop box): `"PAGE 1 OF 2 — FRONT. Print at 100% / Actual Size (do NOT 'Fit to Page')."`
+- **Page 2 (Back):**
+  - Split down the middle with a thin vertical divider line at `x = 1.25 + 3.0 = 4.25"` (leaving clear margins).
+  - **Left Half (Message Side):**
+    - Optional Return Address in small font at top-left.
+    - User's Custom Message wrapped cleanly to fit the left column.
+  - **Right Half (Address Side):**
+    - Top-right corner: small dashed rectangle labeled `STAMP`.
+    - Middle: Recipient / District Office address lines with generous padding.
+    - Bottom `0.625"` strip: leave completely blank for USPS barcode sorting.
+  - Margin note (outside the crop box): `"PAGE 2 OF 2 — BACK. If printing double-sided, flip on LONG edge. If gluing, print both pages on plain paper."`
+
+### 4. On-Page Craft & Printing Instructions (`index.html`)
+Include a clean, friendly **"Civic Crafts: Supplies & How to Make It"** section right below or beside the builder:
+- **Supplies Needed:** Printer, plain paper (or 80–110 lb matte cardstock), empty cereal box or thin cardboard (optional), scissors, glue stick, pen, and a postcard stamp (or Forever stamp if slightly thick).
+- **Option A — Direct Print on Cardstock:** 80–110 lb matte/uncoated cardstock (`0.007"–0.016"` thick), 100% Actual Size, double-sided (flip on long edge).
+- **Option B — Plain Paper + Cereal Box:** Print both pages on regular paper at 100%, cut along dashed lines, glue onto opposite sides of a `6" × 4.25"` piece of thin cardboard using a **glue stick** (not liquid glue), and press flat under a heavy book for 10 minutes.
+- **Quick Mailing Note:** Why sending to a local district office matters (faster delivery, avoids D.C. irradiation delays, staffers tally constituent postcards).
+
+## Acceptance Criteria
+1. Opening `index.html` directly (or via a static local server) works with zero console errors.
+2. Selecting any card + filling out text + clicking **Download Print-Ready PDF** immediately downloads `civic-postcard.pdf`.
+3. Both pages are centered at identical coordinates so holding Page 1 and Page 2 up to a light shows matching `6" × 4.25"` boundaries.
+4. Responsive, clean styling using plain CSS—no external CSS frameworks needed.
+

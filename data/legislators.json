@@ -1,0 +1,2801 @@
+{
+  "senators": {
+    "AK": [
+      {
+        "name": "Sen. Dan Sullivan",
+        "office": "District Office (Anchorage)",
+        "address": "Sen. Dan Sullivan\n510 L St., Suite 750\nAnchorage, AK 99501"
+      },
+      {
+        "name": "Sen. Lisa Murkowski",
+        "office": "District Office (Anchorage)",
+        "address": "Sen. Lisa Murkowski\n510 L St., Suite 600\nAnchorage, AK 99501"
+      }
+    ],
+    "AL": [
+      {
+        "name": "Sen. Katie Boyd Britt",
+        "office": "District Office (Birmingham)",
+        "address": "Sen. Katie Boyd Britt\n1800 5th Avenue North\nBirmingham, AL 35203"
+      },
+      {
+        "name": "Sen. Tommy Tuberville",
+        "office": "District Office (Mobile)",
+        "address": "Sen. Tommy Tuberville\n41 West I-65, Service Rd. N., Suite 2300-A\nMobile, AL 36608"
+      }
+    ],
+    "AR": [
+      {
+        "name": "Sen. John Boozman",
+        "office": "District Office (El Dorado)",
+        "address": "Sen. John Boozman\n106 W. Main St., Suite 104\nEl Dorado, AR 71730"
+      },
+      {
+        "name": "Sen. Tom Cotton",
+        "office": "District Office (El Dorado)",
+        "address": "Sen. Tom Cotton\n106 W. Main St., Suite 410\nEl Dorado, AR 71730"
+      }
+    ],
+    "AZ": [
+      {
+        "name": "Sen. Mark Kelly",
+        "office": "District Office (Phoenix)",
+        "address": "Sen. Mark Kelly\n2201 E. Camelback Rd, Suite 115\nPhoenix, AZ 85016"
+      },
+      {
+        "name": "Sen. Ruben Gallego",
+        "office": "District Office (Phoenix)",
+        "address": "Sen. Ruben Gallego\n3333 E. Camelback Rd, Suite 200\nPhoenix, AZ 85018"
+      }
+    ],
+    "CA": [
+      {
+        "name": "Sen. Adam B. Schiff",
+        "office": "District Office (San Francisco)",
+        "address": "Sen. Adam B. Schiff\n1 Post St, Suite 2450\nSan Francisco, CA 94104"
+      },
+      {
+        "name": "Sen. Alex Padilla",
+        "office": "District Office (Fresno)",
+        "address": "Sen. Alex Padilla\n2500 Tulare Street, Suite 5290\nFresno, CA 93721"
+      }
+    ],
+    "CO": [
+      {
+        "name": "Sen. John W. Hickenlooper",
+        "office": "District Office (Denver)",
+        "address": "Sen. John W. Hickenlooper\n1961 Stout St., Suite 12-300\nDenver, CO 80294"
+      },
+      {
+        "name": "Sen. Michael F. Bennet",
+        "office": "District Office (Colorado Springs)",
+        "address": "Sen. Michael F. Bennet\n409 N. Tejon St., Suite 107\nColorado Springs, CO 80903"
+      }
+    ],
+    "CT": [
+      {
+        "name": "Sen. Christopher Murphy",
+        "office": "District Office (Hartford)",
+        "address": "Sen. Christopher Murphy\n120 Huyshope Ave., Suite 401\nHartford, CT 06106"
+      },
+      {
+        "name": "Sen. Richard Blumenthal",
+        "office": "District Office (Bridgeport)",
+        "address": "Sen. Richard Blumenthal\n915 Lafayette Blvd., Suite 304\nBridgeport, CT 06604"
+      }
+    ],
+    "DE": [
+      {
+        "name": "Sen. Christopher A. Coons",
+        "office": "District Office (Wilmington)",
+        "address": "Sen. Christopher A. Coons\n1105 N. Market St., Suite 100\nWilmington, DE 19801-1233"
+      },
+      {
+        "name": "Sen. Lisa Blunt Rochester",
+        "office": "District Office (Georgetown)",
+        "address": "Sen. Lisa Blunt Rochester\n12 The Circle\nGeorgetown, DE 19947"
+      }
+    ],
+    "FL": [
+      {
+        "name": "Sen. Ashley Moody",
+        "office": "District Office (Tallahassee)",
+        "address": "Sen. Ashley Moody\n402 S. Monroe St., Suite 2105\nTallahassee, FL 32399-6526"
+      },
+      {
+        "name": "Sen. Rick Scott",
+        "office": "District Office (Pensacola)",
+        "address": "Sen. Rick Scott\n221 Palafox Place, Suite 420\nPensacola, FL 32502"
+      }
+    ],
+    "GA": [
+      {
+        "name": "Sen. Jon Ossoff",
+        "office": "District Office (Atlanta)",
+        "address": "Sen. Jon Ossoff\n271 17th Street NW, Suite 1510\nAtlanta, GA 30363"
+      },
+      {
+        "name": "Sen. Raphael G. Warnock",
+        "office": "District Office (Atlanta)",
+        "address": "Sen. Raphael G. Warnock\n201 17th Street NW, Suite 530\nAtlanta, GA 30363"
+      }
+    ],
+    "HI": [
+      {
+        "name": "Sen. Brian Schatz",
+        "office": "District Office (Honolulu)",
+        "address": "Sen. Brian Schatz\n300 Ala Moana Blvd., Room 7-212\nHonolulu, HI 96850"
+      },
+      {
+        "name": "Sen. Mazie K. Hirono",
+        "office": "District Office (Honolulu)",
+        "address": "Sen. Mazie K. Hirono\n300 Ala Moana Blvd., Rm. 3-106\nHonolulu, HI 96850"
+      }
+    ],
+    "IA": [
+      {
+        "name": "Sen. Chuck Grassley",
+        "office": "District Office (Davenport)",
+        "address": "Sen. Chuck Grassley\n201 W. 2nd St., Suite 720\nDavenport, IA 52801"
+      },
+      {
+        "name": "Sen. Joni Ernst",
+        "office": "District Office (Cedar Rapids)",
+        "address": "Sen. Joni Ernst\n111 Seventh Ave. SE, Suite 480\nCedar Rapids, IA 52401"
+      }
+    ],
+    "ID": [
+      {
+        "name": "Sen. James E. Risch",
+        "office": "District Office (Boise)",
+        "address": "Sen. James E. Risch\n350 N. 9th St., Suite 302\nBoise, ID 83702"
+      },
+      {
+        "name": "Sen. Mike Crapo",
+        "office": "District Office (Boise)",
+        "address": "Sen. Mike Crapo\n251 E. Front St., Suite 205\nBoise, ID 83702"
+      }
+    ],
+    "IL": [
+      {
+        "name": "Sen. Richard J. Durbin",
+        "office": "District Office (Carbondale)",
+        "address": "Sen. Richard J. Durbin\n250 W. Cherry St., Suite 115-D\nCarbondale, IL 62901"
+      },
+      {
+        "name": "Sen. Tammy Duckworth",
+        "office": "District Office (Belleville)",
+        "address": "Sen. Tammy Duckworth\n23 Public Sq, Suite 460\nBelleville, IL 62220-1650"
+      }
+    ],
+    "IN": [
+      {
+        "name": "Sen. Jim Banks",
+        "office": "District Office (Fort Wayne)",
+        "address": "Sen. Jim Banks\n1300 S. Harrison St.\nFort Wayne, IN 46802"
+      },
+      {
+        "name": "Sen. Todd Young",
+        "office": "District Office (New Albany)",
+        "address": "Sen. Todd Young\n3602 Northgate Ct, Suite 15\nNew Albany, IN 47150"
+      }
+    ],
+    "KS": [
+      {
+        "name": "Sen. Jerry Moran",
+        "office": "District Office (Hays)",
+        "address": "Sen. Jerry Moran\n1200 Main St., Suite 402\nHays, KS 67601"
+      },
+      {
+        "name": "Sen. Roger Marshall",
+        "office": "District Office (Kansas City)",
+        "address": "Sen. Roger Marshall\n400 State Ave, Suite 1006\nKansas City, KS 66101"
+      }
+    ],
+    "KY": [
+      {
+        "name": "Sen. Mitch McConnell",
+        "office": "District Office (Bowling Green)",
+        "address": "Sen. Mitch McConnell\n241 E. Main St., Room 102\nBowling Green, KY 42101"
+      },
+      {
+        "name": "Sen. Rand Paul",
+        "office": "District Office (Bowling Green)",
+        "address": "Sen. Rand Paul\n563 Hub Boulevard, Suite 201\nBowling Green, KY 42103"
+      }
+    ],
+    "LA": [
+      {
+        "name": "Sen. Bill Cassidy",
+        "office": "District Office (Lafayette)",
+        "address": "Sen. Bill Cassidy\n101 La Rue France, Suite 505\nLafayette, LA 70508"
+      },
+      {
+        "name": "Sen. John Kennedy",
+        "office": "District Office (Alexandria)",
+        "address": "Sen. John Kennedy\n1611 Arnold Drive, Suite 126\nAlexandria, LA 71303"
+      }
+    ],
+    "MA": [
+      {
+        "name": "Sen. Edward J. Markey",
+        "office": "District Office (Springfield)",
+        "address": "Sen. Edward J. Markey\n1550 Main St., 4th Floor\nSpringfield, MA 01103"
+      },
+      {
+        "name": "Sen. Elizabeth Warren",
+        "office": "District Office (Springfield)",
+        "address": "Sen. Elizabeth Warren\n1550 Main St., Suite 406\nSpringfield, MA 01103"
+      }
+    ],
+    "MD": [
+      {
+        "name": "Sen. Angela D. Alsobrooks",
+        "office": "District Office (Bowie)",
+        "address": "Sen. Angela D. Alsobrooks\n10201 Martin Luther King Jr Hwy, Suite 210\nBowie, MD 20720"
+      },
+      {
+        "name": "Sen. Chris Van Hollen",
+        "office": "District Office (Rockville)",
+        "address": "Sen. Chris Van Hollen\n111 Rockville Pike, Suite 960\nRockville, MD 20850"
+      }
+    ],
+    "ME": [
+      {
+        "name": "Sen. Angus S. King, Jr.",
+        "office": "District Office (Bangor)",
+        "address": "Sen. Angus S. King, Jr.\n202 Harlow St., Suite 20350\nBangor, ME 04401"
+      },
+      {
+        "name": "Sen. Susan M. Collins",
+        "office": "District Office (Augusta)",
+        "address": "Sen. Susan M. Collins\n68 Sewall St., Room 507\nAugusta, ME 04330"
+      }
+    ],
+    "MI": [
+      {
+        "name": "Sen. Elissa Slotkin",
+        "office": "District Office (Lansing)",
+        "address": "Sen. Elissa Slotkin\n315 W. Allegan St., Suite 207\nLansing, MI 48933"
+      },
+      {
+        "name": "Sen. Gary C. Peters",
+        "office": "District Office (Detroit)",
+        "address": "Sen. Gary C. Peters\n477 Michigan Ave., Suite 1837\nDetroit, MI 48226"
+      }
+    ],
+    "MN": [
+      {
+        "name": "Sen. Amy Klobuchar",
+        "office": "District Office (Minneapolis)",
+        "address": "Sen. Amy Klobuchar\n1200 Washington Avenue South, Room 250\nMinneapolis, MN 55415"
+      },
+      {
+        "name": "Sen. Tina Smith",
+        "office": "District Office (Moorhead)",
+        "address": "Sen. Tina Smith\n819 Center Avenue, Suite 2A\nMoorhead, MN 56560"
+      }
+    ],
+    "MO": [
+      {
+        "name": "Sen. Eric Schmitt",
+        "office": "District Office (St. Louis)",
+        "address": "Sen. Eric Schmitt\n111 South 10th Street, Suite 23.305\nSt. Louis, MO 63102"
+      },
+      {
+        "name": "Sen. Josh Hawley",
+        "office": "District Office (Cape Girardeau)",
+        "address": "Sen. Josh Hawley\n555 Independence Street, #1600\nCape Girardeau, MO 63703-6235"
+      }
+    ],
+    "MS": [
+      {
+        "name": "Sen. Cindy Hyde-Smith",
+        "office": "District Office (Jackson)",
+        "address": "Sen. Cindy Hyde-Smith\n190 East Capitol St., #550\nJackson, MS 39201"
+      },
+      {
+        "name": "Sen. Roger F. Wicker",
+        "office": "District Office (Gulfport)",
+        "address": "Sen. Roger F. Wicker\n2909 13th St., 3rd Floor, Suite 303\nGulfport, MS 39501"
+      }
+    ],
+    "MT": [
+      {
+        "name": "Sen. Steve Daines",
+        "office": "District Office (Billings)",
+        "address": "Sen. Steve Daines\n222 N. 32nd St., Suite 100\nBillings, MT 59101"
+      },
+      {
+        "name": "Sen. Tim Sheehy",
+        "office": "District Office (Billings)",
+        "address": "Sen. Tim Sheehy\n2900 4th Ave N, Suite 201\nBillings, MT 59101"
+      }
+    ],
+    "NC": [
+      {
+        "name": "Sen. Ted Budd",
+        "office": "District Office (Advance)",
+        "address": "Sen. Ted Budd\n5380 US Highway 158, Suite 202\nAdvance, NC 27006"
+      },
+      {
+        "name": "Sen. Thom Tillis",
+        "office": "District Office (Greenville)",
+        "address": "Sen. Thom Tillis\n1694 E. Arlington Blvd., Suite B\nGreenville, NC 27858"
+      }
+    ],
+    "ND": [
+      {
+        "name": "Sen. John Hoeven",
+        "office": "District Office (Bismarck)",
+        "address": "Sen. John Hoeven\n220 E. Rosser Ave., Room 312\nBismarck, ND 58501"
+      },
+      {
+        "name": "Sen. Kevin Cramer",
+        "office": "District Office (Bismarck)",
+        "address": "Sen. Kevin Cramer\n220 E. Rosser Ave.\nBismarck, ND 58501"
+      }
+    ],
+    "NE": [
+      {
+        "name": "Sen. Deb Fischer",
+        "office": "District Office (Kearney)",
+        "address": "Sen. Deb Fischer\n20 W. 23rd St.\nKearney, NE 68847"
+      },
+      {
+        "name": "Sen. Pete Ricketts",
+        "office": "District Office (Omaha)",
+        "address": "Sen. Pete Ricketts\n304 N. 168th Circle, Suite 213\nOmaha, NE 68118"
+      }
+    ],
+    "NH": [
+      {
+        "name": "Sen. Jeanne Shaheen",
+        "office": "District Office (Berlin)",
+        "address": "Sen. Jeanne Shaheen\n961 Main St.\nBerlin, NH 03570"
+      },
+      {
+        "name": "Sen. Margaret Wood Hassan",
+        "office": "District Office (Berlin)",
+        "address": "Sen. Margaret Wood Hassan\n168 Main Street, Lower Level\nBerlin, NH 03570"
+      }
+    ],
+    "NJ": [
+      {
+        "name": "Sen. Andy Kim",
+        "office": "District Office (Barrington)",
+        "address": "Sen. Andy Kim\n208 White Horse Pike, Suite 18\nBarrington, NJ 08007"
+      },
+      {
+        "name": "Sen. Cory A. Booker",
+        "office": "District Office (Newark)",
+        "address": "Sen. Cory A. Booker\nOne Gateway Center, 23rd Floor\nNewark, NJ 07102"
+      }
+    ],
+    "NM": [
+      {
+        "name": "Sen. Ben Ray Luján",
+        "office": "District Office (Las Vegas)",
+        "address": "Sen. Ben Ray Luján\n1103 National Ave, Suite 210\nLas Vegas, NM 87701-4024"
+      },
+      {
+        "name": "Sen. Martin Heinrich",
+        "office": "District Office (Albuquerque)",
+        "address": "Sen. Martin Heinrich\n400 Gold Ave. SW, Suite 1080\nAlbuquerque, NM 87102"
+      }
+    ],
+    "NV": [
+      {
+        "name": "Sen. Catherine Cortez Masto",
+        "office": "District Office (Las Vegas)",
+        "address": "Sen. Catherine Cortez Masto\n333 Las Vegas Boulevard South, Suite 8016\nLas Vegas, NV 89101"
+      },
+      {
+        "name": "Sen. Jacky Rosen",
+        "office": "District Office (Reno)",
+        "address": "Sen. Jacky Rosen\n400 S Virginia St, Suite 738\nReno, NV 89501-2132"
+      }
+    ],
+    "NY": [
+      {
+        "name": "Sen. Charles E. Schumer",
+        "office": "District Office (Rochester)",
+        "address": "Sen. Charles E. Schumer\n100 State St., Room 3040\nRochester, NY 14614"
+      },
+      {
+        "name": "Sen. Kirsten E. Gillibrand",
+        "office": "District Office (Albany)",
+        "address": "Sen. Kirsten E. Gillibrand\n11A Clinton Avenue, Room 821\nAlbany, NY 12207"
+      }
+    ],
+    "OH": [
+      {
+        "name": "Sen. Bernie Moreno",
+        "office": "District Office (Columbus)",
+        "address": "Sen. Bernie Moreno\n200 North High St, Room 618\nColumbus, OH 43215"
+      },
+      {
+        "name": "Sen. Sherrod Brown",
+        "office": "Local Office Not Listed (check senate.gov)",
+        "address": "Sen. Sherrod Brown\n[Local district office not yet listed — look up at senate.gov]"
+      }
+    ],
+    "OK": [
+      {
+        "name": "Sen. James Lankford",
+        "office": "District Office (Oklahoma City)",
+        "address": "Sen. James Lankford\n1015 N. Broadway Ave., Suite 310\nOklahoma City, OK 73102"
+      },
+      {
+        "name": "Sen. Kevin Hern",
+        "office": "District Office (Tulsa)",
+        "address": "Sen. Kevin Hern\n2448 E. 81st St., Suite 5150\nTulsa, OK 74137"
+      }
+    ],
+    "OR": [
+      {
+        "name": "Sen. Jeff Merkley",
+        "office": "District Office (Baker City)",
+        "address": "Sen. Jeff Merkley\n1705 Main St., Suite 504\nBaker City, OR 97814"
+      },
+      {
+        "name": "Sen. Ron Wyden",
+        "office": "District Office (Bend)",
+        "address": "Sen. Ron Wyden\n131 NW. Hawthorne Ave., Suite 107\nBend, OR 97701"
+      }
+    ],
+    "PA": [
+      {
+        "name": "Sen. David McCormick",
+        "office": "District Office (Harrisburg)",
+        "address": "Sen. David McCormick\n200 North Third St, Suite 14A/14th Floor\nHarrisburg, PA 17101"
+      },
+      {
+        "name": "Sen. John Fetterman",
+        "office": "District Office (Pittsburgh)",
+        "address": "Sen. John Fetterman\n1000 Liberty Avenue, Suite 1811\nPittsburgh, PA 15222"
+      }
+    ],
+    "RI": [
+      {
+        "name": "Sen. Jack Reed",
+        "office": "District Office (Cranston)",
+        "address": "Sen. Jack Reed\n1000 Chapel View Blvd., Suite 290\nCranston, RI 02920"
+      },
+      {
+        "name": "Sen. Sheldon Whitehouse",
+        "office": "District Office (Providence)",
+        "address": "Sen. Sheldon Whitehouse\n170 Westminster St., Suite 200\nProvidence, RI 02903"
+      }
+    ],
+    "SC": [
+      {
+        "name": "Sen. Darline Graham",
+        "office": "Local Office Not Listed (check senate.gov)",
+        "address": "Sen. Darline Graham\n[Local district office not yet listed — look up at senate.gov]"
+      },
+      {
+        "name": "Sen. Tim Scott",
+        "office": "District Office (Columbia)",
+        "address": "Sen. Tim Scott\n1901 Main St., Suite 1425\nColumbia, SC 29201"
+      }
+    ],
+    "SD": [
+      {
+        "name": "Sen. John Thune",
+        "office": "District Office (Rapid City)",
+        "address": "Sen. John Thune\n246 Founders Park Dr., Suite 102\nRapid City, SD 57701"
+      },
+      {
+        "name": "Sen. Mike Rounds",
+        "office": "District Office (Pierre)",
+        "address": "Sen. Mike Rounds\n111 W. Capitol Ave., Suite 210\nPierre, SD 57501"
+      }
+    ],
+    "TN": [
+      {
+        "name": "Sen. Bill Hagerty",
+        "office": "District Office (Nashville)",
+        "address": "Sen. Bill Hagerty\n719 Church Street, Suite 2150\nNashville, TN 37203"
+      },
+      {
+        "name": "Sen. Marsha Blackburn",
+        "office": "District Office (Chattanooga)",
+        "address": "Sen. Marsha Blackburn\n10 West M. L. King Blvd, 6th Floor\nChattanooga, TN 37402"
+      }
+    ],
+    "TX": [
+      {
+        "name": "Sen. John Cornyn",
+        "office": "District Office (Austin)",
+        "address": "Sen. John Cornyn\n221 W. Sixth St., Suite 1350\nAustin, TX 78701"
+      },
+      {
+        "name": "Sen. Ted Cruz",
+        "office": "District Office (Austin)",
+        "address": "Sen. Ted Cruz\n300 E 8th, Suite 961\nAustin, TX 78701"
+      }
+    ],
+    "UT": [
+      {
+        "name": "Sen. John R. Curtis",
+        "office": "District Office (Salt Lake City)",
+        "address": "Sen. John R. Curtis\n125 S. State Street, Suite 8402\nSalt Lake City, UT 84138"
+      },
+      {
+        "name": "Sen. Mike Lee",
+        "office": "District Office (Ogden)",
+        "address": "Sen. Mike Lee\n324 25th St., Suite 1410\nOgden, UT 84401"
+      }
+    ],
+    "VA": [
+      {
+        "name": "Sen. Mark R. Warner",
+        "office": "District Office (Abingdon)",
+        "address": "Sen. Mark R. Warner\n180 W. Main St., Room 235\nAbingdon, VA 24210"
+      },
+      {
+        "name": "Sen. Tim Kaine",
+        "office": "District Office (Abingdon)",
+        "address": "Sen. Tim Kaine\n121 Russell Rd., Suite 2\nAbingdon, VA 24210"
+      }
+    ],
+    "VT": [
+      {
+        "name": "Sen. Bernard Sanders",
+        "office": "District Office (Burlington)",
+        "address": "Sen. Bernard Sanders\n1 Church St., 3rd Floor\nBurlington, VT 05401"
+      },
+      {
+        "name": "Sen. Peter Welch",
+        "office": "District Office (Burlington)",
+        "address": "Sen. Peter Welch\n199 Main St., 4th Floor\nBurlington, VT 05401"
+      }
+    ],
+    "WA": [
+      {
+        "name": "Sen. Maria Cantwell",
+        "office": "District Office (Everett)",
+        "address": "Sen. Maria Cantwell\n2930 Wetmore Ave., Suite 9B\nEverett, WA 98201"
+      },
+      {
+        "name": "Sen. Patty Murray",
+        "office": "District Office (Everett)",
+        "address": "Sen. Patty Murray\n2930 Wetmore Ave., Suite 9D\nEverett, WA 98201"
+      }
+    ],
+    "WI": [
+      {
+        "name": "Sen. Ron Johnson",
+        "office": "District Office (Milwaukee)",
+        "address": "Sen. Ron Johnson\n517 E. Wisconsin Ave., Suite 408\nMilwaukee, WI 53202"
+      },
+      {
+        "name": "Sen. Tammy Baldwin",
+        "office": "District Office (Eau Claire)",
+        "address": "Sen. Tammy Baldwin\n500 South Barstow St., Suite LL2\nEau Claire, WI 54701"
+      }
+    ],
+    "WV": [
+      {
+        "name": "Sen. James C. Justice",
+        "office": "District Office (Charleston)",
+        "address": "Sen. James C. Justice\n900 Pennsylvania, Suite 629\nCharleston, WV 25302"
+      },
+      {
+        "name": "Sen. Shelley Moore Capito",
+        "office": "District Office (Martinsburg)",
+        "address": "Sen. Shelley Moore Capito\n300 Foxcroft Ave., Suite 202A\nMartinsburg, WV 25401"
+      }
+    ],
+    "WY": [
+      {
+        "name": "Sen. Cynthia M. Lummis",
+        "office": "District Office (Cheyenne)",
+        "address": "Sen. Cynthia M. Lummis\n2120 Capitol Avenue, Suite 2007\nCheyenne, WY 82001"
+      },
+      {
+        "name": "Sen. John Barrasso",
+        "office": "District Office (Casper)",
+        "address": "Sen. John Barrasso\n100 E. B St., Suite 2004\nCasper, WY 82601"
+      }
+    ]
+  },
+  "representatives": {
+    "AK-AL": {
+      "name": "Rep. Nicholas J. Begich III",
+      "office": "District Office (Anchorage)",
+      "address": "Rep. Nicholas J. Begich III\n1016 W Sixth Ave, Suite 406\nAnchorage, AK 99501"
+    },
+    "AL-01": {
+      "name": "Rep. Barry Moore",
+      "office": "District Office (Dothan)",
+      "address": "Rep. Barry Moore\n217 Graceland Drive, Suite 5\nDothan, AL 36305"
+    },
+    "AL-02": {
+      "name": "Rep. Shomari Figures",
+      "office": "District Office (Montgomery)",
+      "address": "Rep. Shomari Figures\n150 Dexter Ave\nMontgomery, AL 36104"
+    },
+    "AL-03": {
+      "name": "Rep. Mike Rogers",
+      "office": "District Office (Opelika)",
+      "address": "Rep. Mike Rogers\n701 Avenue A, Suite 300\nOpelika, AL 36801"
+    },
+    "AL-04": {
+      "name": "Rep. Robert B. Aderholt",
+      "office": "District Office (Cullman)",
+      "address": "Rep. Robert B. Aderholt\n205 4th Ave. NE, Suite 104\nCullman, AL 35055"
+    },
+    "AL-05": {
+      "name": "Rep. Dale W. Strong",
+      "office": "District Office (Decatur)",
+      "address": "Rep. Dale W. Strong\n302 Lee Street NE\nDecatur, AL 35601"
+    },
+    "AL-06": {
+      "name": "Rep. Gary J. Palmer",
+      "office": "District Office (Birmingham)",
+      "address": "Rep. Gary J. Palmer\n3535 Grandview Pkwy., Suite 525\nBirmingham, AL 35243"
+    },
+    "AL-07": {
+      "name": "Rep. Terri A. Sewell",
+      "office": "District Office (Selma)",
+      "address": "Rep. Terri A. Sewell\n908 Alabama Ave., Suite 112\nSelma, AL 36701"
+    },
+    "AR-01": {
+      "name": "Rep. Eric A. \"Rick\" Crawford",
+      "office": "District Office (Cabot)",
+      "address": "Rep. Eric A. \"Rick\" Crawford\n112 S. 1st\nCabot, AR 72023"
+    },
+    "AR-02": {
+      "name": "Rep. J. French Hill",
+      "office": "District Office (Little Rock)",
+      "address": "Rep. J. French Hill\n1501 N. University Ave., Suite 630\nLittle Rock, AR 72207"
+    },
+    "AR-03": {
+      "name": "Rep. Steve Womack",
+      "office": "District Office (Fort Smith)",
+      "address": "Rep. Steve Womack\n6101 Phoenix Ave, Suite 4\nFort Smith, AR 72903-5083"
+    },
+    "AR-04": {
+      "name": "Rep. Bruce Westerman",
+      "office": "District Office (El Dorado)",
+      "address": "Rep. Bruce Westerman\n101 N. Washington Ave., Suite 406\nEl Dorado, AR 71730"
+    },
+    "AS-AL": {
+      "name": "Rep. Aumua Amata Coleman Radewagen",
+      "office": "District Office (Pagopago)",
+      "address": "Rep. Aumua Amata Coleman Radewagen\n1 Fagatogo Square, Box 5859\nPagopago, AS 96799"
+    },
+    "AZ-01": {
+      "name": "Rep. David Schweikert",
+      "office": "District Office (Scottsdale)",
+      "address": "Rep. David Schweikert\n14500 N Northsight Blvd, Suite 221\nScottsdale, AZ 85260-3658"
+    },
+    "AZ-02": {
+      "name": "Rep. Elijah Crane",
+      "office": "District Office (Prescott)",
+      "address": "Rep. Elijah Crane\n122 N. Cortez St., Suite 211\nPrescott, AZ 86301"
+    },
+    "AZ-03": {
+      "name": "Rep. Yassamin Ansari",
+      "office": "District Office (Phoenix)",
+      "address": "Rep. Yassamin Ansari\n3770 N 7th St, Suite 100b\nPhoenix, AZ 85014"
+    },
+    "AZ-04": {
+      "name": "Rep. Greg Stanton",
+      "office": "District Office (Mesa)",
+      "address": "Rep. Greg Stanton\n1220 S Alma School Rd, Ste 209\nMesa, AZ 85210"
+    },
+    "AZ-05": {
+      "name": "Rep. Andy Biggs",
+      "office": "District Office (Mesa)",
+      "address": "Rep. Andy Biggs\n2509 S. Power Rd., Suite 204\nMesa, AZ 85209"
+    },
+    "AZ-06": {
+      "name": "Rep. Juan Ciscomani",
+      "office": "District Office (Sierra Vista)",
+      "address": "Rep. Juan Ciscomani\n2600 E. Wilcox Dr., Room H-106\nSierra Vista, AZ 85635"
+    },
+    "AZ-07": {
+      "name": "Rep. Adelita S. Grijalva",
+      "office": "District Office (Tucson)",
+      "address": "Rep. Adelita S. Grijalva\n101 W. Irvington Road\nTucson, AZ 85714"
+    },
+    "AZ-08": {
+      "name": "Rep. Abraham J. Hamadeh",
+      "office": "District Office (Surprise)",
+      "address": "Rep. Abraham J. Hamadeh\n12515 W. Bell Rd, Suite 104\nSurprise, AZ 85378"
+    },
+    "AZ-09": {
+      "name": "Rep. Paul A. Gosar",
+      "office": "District Office (Goodyear)",
+      "address": "Rep. Paul A. Gosar\n1300 S. Litchfield Road, Suite 115-H\nGoodyear, AZ 85338"
+    },
+    "CA-01": {
+      "name": "Rep. James Gallagher",
+      "office": "Local Office Not Listed (check house.gov)",
+      "address": "Rep. James Gallagher\n[Local district office not yet listed — look up at house.gov]"
+    },
+    "CA-02": {
+      "name": "Rep. Jared Huffman",
+      "office": "District Office (Eureka)",
+      "address": "Rep. Jared Huffman\n317 Third St., Suite 1\nEureka, CA 95501"
+    },
+    "CA-03": {
+      "name": "Rep. Kevin Kiley",
+      "office": "District Office (Rocklin)",
+      "address": "Rep. Kevin Kiley\n6538 Lonetree Blvd, Suite 200\nRocklin, CA 95765"
+    },
+    "CA-04": {
+      "name": "Rep. Mike Thompson",
+      "office": "District Office (Napa)",
+      "address": "Rep. Mike Thompson\n2721 Napa Valley Corporate Dr.\nNapa, CA 94558"
+    },
+    "CA-05": {
+      "name": "Rep. Tom McClintock",
+      "office": "District Office (Modesto)",
+      "address": "Rep. Tom McClintock\n1020 15th Street, Suite 11\nModesto, CA 95354"
+    },
+    "CA-06": {
+      "name": "Rep. Ami Bera",
+      "office": "District Office (Sacramento)",
+      "address": "Rep. Ami Bera\n8950 Cal Center Dr., Suite 100\nSacramento, CA 95826"
+    },
+    "CA-07": {
+      "name": "Rep. Doris O. Matsui",
+      "office": "District Office (Sacramento)",
+      "address": "Rep. Doris O. Matsui\n501 I St., Suite 12-600\nSacramento, CA 95814"
+    },
+    "CA-08": {
+      "name": "Rep. John Garamendi",
+      "office": "District Office (Fairfield)",
+      "address": "Rep. John Garamendi\n1261 Travis Boulevard, Suite 100\nFairfield, CA 94533"
+    },
+    "CA-09": {
+      "name": "Rep. Josh Harder",
+      "office": "District Office (Stockton)",
+      "address": "Rep. Josh Harder\n1776 W March Ln, Suite 360\nStockton, CA 95207"
+    },
+    "CA-10": {
+      "name": "Rep. Mark DeSaulnier",
+      "office": "District Office (Walnut Creek)",
+      "address": "Rep. Mark DeSaulnier\n3100 Oak Road, Suite 110\nWalnut Creek, CA 94597"
+    },
+    "CA-11": {
+      "name": "Rep. Nancy Pelosi",
+      "office": "District Office (San Francisco)",
+      "address": "Rep. Nancy Pelosi\n90 7th St., Suite 2-800\nSan Francisco, CA 94103"
+    },
+    "CA-12": {
+      "name": "Rep. Lateefah Simon",
+      "office": "Local Office Not Listed (check house.gov)",
+      "address": "Rep. Lateefah Simon\n[Local district office not yet listed — look up at house.gov]"
+    },
+    "CA-13": {
+      "name": "Rep. Adam Gray",
+      "office": "District Office (Turlock)",
+      "address": "Rep. Adam Gray\n90 S. First St.\nTurlock, CA 95380"
+    },
+    "CA-14": {
+      "name": "Rep. Aisha Wahab",
+      "office": "Local Office Not Listed (check house.gov)",
+      "address": "Rep. Aisha Wahab\n[Local district office not yet listed — look up at house.gov]"
+    },
+    "CA-15": {
+      "name": "Rep. Kevin Mullin",
+      "office": "District Office (San Mateo)",
+      "address": "Rep. Kevin Mullin\n1528 S. El Camino Real, Suite 307\nSan Mateo, CA 94402"
+    },
+    "CA-16": {
+      "name": "Rep. Sam T. Liccardo",
+      "office": "District Office (Half Moon Bay)",
+      "address": "Rep. Sam T. Liccardo\n270 Capistrano Rd, Suite 6\nHalf Moon Bay, CA 94019"
+    },
+    "CA-17": {
+      "name": "Rep. Ro Khanna",
+      "office": "District Office (Santa Clara)",
+      "address": "Rep. Ro Khanna\n3150 De La Cruz Blvd, Suite 240\nSanta Clara, CA 95054"
+    },
+    "CA-18": {
+      "name": "Rep. Zoe Lofgren",
+      "office": "District Office (San Jose)",
+      "address": "Rep. Zoe Lofgren\n635 N. First St., Suite B\nSan Jose, CA 95112"
+    },
+    "CA-19": {
+      "name": "Rep. Jimmy Panetta",
+      "office": "District Office (Santa Cruz)",
+      "address": "Rep. Jimmy Panetta\n701 Ocean St., Room 318C\nSanta Cruz, CA 95060"
+    },
+    "CA-20": {
+      "name": "Rep. Vince Fong",
+      "office": "District Office (Bakersfield)",
+      "address": "Rep. Vince Fong\n9700 Stockdale Highway, Suite 300\nBakersfield, CA 93311"
+    },
+    "CA-21": {
+      "name": "Rep. Jim Costa",
+      "office": "District Office (Visalia)",
+      "address": "Rep. Jim Costa\n425 E. Oak Ave, Suite 202\nVisalia, CA 93291"
+    },
+    "CA-22": {
+      "name": "Rep. David G. Valadao",
+      "office": "District Office (Hanford)",
+      "address": "Rep. David G. Valadao\n107 South Douty Street\nHanford, CA 93230"
+    },
+    "CA-23": {
+      "name": "Rep. Jay Obernolte",
+      "office": "District Office (Hesperia)",
+      "address": "Rep. Jay Obernolte\n9700 Seventh Ave., Suite 201\nHesperia, CA 92345"
+    },
+    "CA-24": {
+      "name": "Rep. Salud O. Carbajal",
+      "office": "District Office (San Luis Obispo)",
+      "address": "Rep. Salud O. Carbajal\n1411 Marsh St., Suite 205\nSan Luis Obispo, CA 93401"
+    },
+    "CA-25": {
+      "name": "Rep. Raul Ruiz",
+      "office": "District Office (Hemet)",
+      "address": "Rep. Raul Ruiz\n445 E. Florida Ave., 2nd Floor\nHemet, CA 92543"
+    },
+    "CA-26": {
+      "name": "Rep. Julia Brownley",
+      "office": "District Office (Oxnard)",
+      "address": "Rep. Julia Brownley\n201 East Fourth St., Suite 209B\nOxnard, CA 93030"
+    },
+    "CA-27": {
+      "name": "Rep. George Whitesides",
+      "office": "District Office (Palmdale)",
+      "address": "Rep. George Whitesides\n1043 West Ave M4, Suite A\nPalmdale, CA 93551"
+    },
+    "CA-28": {
+      "name": "Rep. Judy Chu",
+      "office": "District Office (Claremont)",
+      "address": "Rep. Judy Chu\n415 W. Foothill Blvd., Suite 122\nClaremont, CA 91711"
+    },
+    "CA-29": {
+      "name": "Rep. Luz M. Rivas",
+      "office": "District Office (Arleta)",
+      "address": "Rep. Luz M. Rivas\n9300 Laurel Canyon Blvd, First Floor\nArleta, CA 91331"
+    },
+    "CA-30": {
+      "name": "Rep. Laura Friedman",
+      "office": "District Office (Burbank)",
+      "address": "Rep. Laura Friedman\n245 E Olive Ave, Suite 200\nBurbank, CA 91502"
+    },
+    "CA-31": {
+      "name": "Rep. Gilbert Ray Cisneros, Jr.",
+      "office": "District Office (Covina)",
+      "address": "Rep. Gilbert Ray Cisneros, Jr.\n100 S. Citrus Ave, Suite 204\nCovina, CA 91723"
+    },
+    "CA-32": {
+      "name": "Rep. Brad Sherman",
+      "office": "District Office (Sherman Oaks)",
+      "address": "Rep. Brad Sherman\n5000 Van Nuys Blvd., Suite 420\nSherman Oaks, CA 91403"
+    },
+    "CA-33": {
+      "name": "Rep. Pete Aguilar",
+      "office": "District Office (San Bernardino)",
+      "address": "Rep. Pete Aguilar\n685 E. Carnegie Dr., Suite 100\nSan Bernardino, CA 92408"
+    },
+    "CA-34": {
+      "name": "Rep. Jimmy Gomez",
+      "office": "District Office (Los Angeles)",
+      "address": "Rep. Jimmy Gomez\n350 S. Bixel St., #120\nLos Angeles, CA 90017"
+    },
+    "CA-35": {
+      "name": "Rep. Norma J. Torres",
+      "office": "District Office (Ontario)",
+      "address": "Rep. Norma J. Torres\n3200 Inland Empire Blvd., Suite 200B\nOntario, CA 91764"
+    },
+    "CA-36": {
+      "name": "Rep. Ted Lieu",
+      "office": "District Office (Manhattan Beach)",
+      "address": "Rep. Ted Lieu\n1600 Rosecrans Ave., 4th Floor\nManhattan Beach, CA 90266"
+    },
+    "CA-37": {
+      "name": "Rep. Sydney Kamlager-Dove",
+      "office": "District Office (Los Angeles)",
+      "address": "Rep. Sydney Kamlager-Dove\n4929 Wilshire Blvd., Suite 650\nLos Angeles, CA 90010"
+    },
+    "CA-38": {
+      "name": "Rep. Linda T. Sánchez",
+      "office": "District Office (Whittier)",
+      "address": "Rep. Linda T. Sánchez\n15111 Whittier Blvd, Suite 220\nWhittier, CA 90603"
+    },
+    "CA-39": {
+      "name": "Rep. Mark Takano",
+      "office": "District Office (Riverside)",
+      "address": "Rep. Mark Takano\n3403 10th St., Suite 610\nRiverside, CA 92501"
+    },
+    "CA-40": {
+      "name": "Rep. Young Kim",
+      "office": "District Office (Mission Viejo)",
+      "address": "Rep. Young Kim\n200 Civic Center\nMission Viejo, CA 92691"
+    },
+    "CA-41": {
+      "name": "Rep. Ken Calvert",
+      "office": "District Office (Corona)",
+      "address": "Rep. Ken Calvert\n400 S. Vicentia Ave., Suite 125\nCorona, CA 92882"
+    },
+    "CA-42": {
+      "name": "Rep. Robert Garcia",
+      "office": "District Office (Long Beach)",
+      "address": "Rep. Robert Garcia\n415 West Ocean Blvd., Suite 2803\nLong Beach, CA 90802"
+    },
+    "CA-43": {
+      "name": "Rep. Maxine Waters",
+      "office": "District Office (Hawthorne)",
+      "address": "Rep. Maxine Waters\n13605 Hawthorne Blvd.\nHawthorne, CA 90250"
+    },
+    "CA-44": {
+      "name": "Rep. Nanette Diaz Barragán",
+      "office": "District Office (Carson)",
+      "address": "Rep. Nanette Diaz Barragán\n701 E. Carson St.\nCarson, CA 90745"
+    },
+    "CA-45": {
+      "name": "Rep. Derek Tran",
+      "office": "District Office (Cypress)",
+      "address": "Rep. Derek Tran\n6803 International Ave., Suite 100\nCypress, CA 90630"
+    },
+    "CA-46": {
+      "name": "Rep. J. Luis Correa",
+      "office": "District Office (Santa Ana)",
+      "address": "Rep. J. Luis Correa\n2323 N. Broadway, Suite 319\nSanta Ana, CA 92706"
+    },
+    "CA-47": {
+      "name": "Rep. Dave Min",
+      "office": "District Office (Costa Mesa)",
+      "address": "Rep. Dave Min\n1370 Adams Ave, Suite A\nCosta Mesa, CA 92626"
+    },
+    "CA-48": {
+      "name": "Rep. Darrell Issa",
+      "office": "District Office (Escondido)",
+      "address": "Rep. Darrell Issa\n221 W. Crest St, #110\nEscondido, CA 92025"
+    },
+    "CA-49": {
+      "name": "Rep. Mike Levin",
+      "office": "District Office (Oceanside)",
+      "address": "Rep. Mike Levin\n2204 El Camino Real, Suite 314\nOceanside, CA 92054"
+    },
+    "CA-50": {
+      "name": "Rep. Scott H. Peters",
+      "office": "District Office (San Diego)",
+      "address": "Rep. Scott H. Peters\n4350 Executive Dr., Suite 105\nSan Diego, CA 92121"
+    },
+    "CA-51": {
+      "name": "Rep. Sara Jacobs",
+      "office": "Local Office Not Listed (check house.gov)",
+      "address": "Rep. Sara Jacobs\n[Local district office not yet listed — look up at house.gov]"
+    },
+    "CA-52": {
+      "name": "Rep. Juan Vargas",
+      "office": "District Office (Chula Vista)",
+      "address": "Rep. Juan Vargas\n333 F St., Suite A\nChula Vista, CA 91910"
+    },
+    "CO-01": {
+      "name": "Rep. Diana DeGette",
+      "office": "District Office (Denver)",
+      "address": "Rep. Diana DeGette\n600 Grant Street, Suite 850\nDenver, CO 80203"
+    },
+    "CO-02": {
+      "name": "Rep. Joe Neguse",
+      "office": "District Office (Boulder)",
+      "address": "Rep. Joe Neguse\n2503 Walnut St, Suite 300\nBoulder, CO 80302-5748"
+    },
+    "CO-03": {
+      "name": "Rep. Jeff Hurd",
+      "office": "District Office (Grand Junction)",
+      "address": "Rep. Jeff Hurd\n743 Horizon Ct, Suite 112\nGrand Junction, CO 81506"
+    },
+    "CO-04": {
+      "name": "Rep. Lauren Boebert",
+      "office": "District Office (Castle Rock)",
+      "address": "Rep. Lauren Boebert\n900 Castleton Rd., Suite 112\nCastle Rock, CO 80109"
+    },
+    "CO-05": {
+      "name": "Rep. Jeff Crank",
+      "office": "District Office (Colorado Springs)",
+      "address": "Rep. Jeff Crank\n455 E. Pikes Peak Ave, Suite 103\nColorado Springs, CO 80903"
+    },
+    "CO-06": {
+      "name": "Rep. Jason Crow",
+      "office": "District Office (Aurora)",
+      "address": "Rep. Jason Crow\n2170 S Parker Road, #280\nAurora, CO 80231"
+    },
+    "CO-07": {
+      "name": "Rep. Brittany Pettersen",
+      "office": "District Office (Lakewood)",
+      "address": "Rep. Brittany Pettersen\n550 S. Wadsworth Blvd., Suite 400\nLakewood, CO 80226"
+    },
+    "CO-08": {
+      "name": "Rep. Gabe Evans",
+      "office": "District Office (Greeley)",
+      "address": "Rep. Gabe Evans\n3400 West 16th St, Suite C\nGreeley, CO 80634"
+    },
+    "CT-01": {
+      "name": "Rep. John B. Larson",
+      "office": "District Office (East Hartford)",
+      "address": "Rep. John B. Larson\n361 Main Street, 3rd Floor\nEast Hartford, CT 06118"
+    },
+    "CT-02": {
+      "name": "Rep. Joe Courtney",
+      "office": "District Office (Enfield)",
+      "address": "Rep. Joe Courtney\n77 Hazard Ave., Unit J\nEnfield, CT 06082"
+    },
+    "CT-03": {
+      "name": "Rep. Rosa L. DeLauro",
+      "office": "District Office (New Haven)",
+      "address": "Rep. Rosa L. DeLauro\n59 Elm St.\nNew Haven, CT 06510"
+    },
+    "CT-04": {
+      "name": "Rep. James A. Himes",
+      "office": "District Office (Stamford)",
+      "address": "Rep. James A. Himes\n888 Washington Blvd., 10th Floor\nStamford, CT 06901"
+    },
+    "CT-05": {
+      "name": "Rep. Jahana Hayes",
+      "office": "District Office (Waterbury)",
+      "address": "Rep. Jahana Hayes\n108 Bank St, 2nd Floor\nWaterbury, CT 06702-2233"
+    },
+    "DC-AL": {
+      "name": "Rep. Eleanor Holmes Norton",
+      "office": "District Office (Washington)",
+      "address": "Rep. Eleanor Holmes Norton\n1300 Pennsylvania Ave NW, Suite M-1000\nWashington, DC 20004"
+    },
+    "DE-AL": {
+      "name": "Rep. Sarah McBride",
+      "office": "District Office (Wilmington)",
+      "address": "Rep. Sarah McBride\n1105 North Market St, Suite 400\nWilmington, DE 19801"
+    },
+    "FL-01": {
+      "name": "Rep. Jimmy Patronis",
+      "office": "District Office (Crestview)",
+      "address": "Rep. Jimmy Patronis\n805 E. James Lee Blvd.\nCrestview, FL 32539"
+    },
+    "FL-02": {
+      "name": "Rep. Neal P. Dunn",
+      "office": "District Office (Panama City)",
+      "address": "Rep. Neal P. Dunn\n840 W. 11th St., Suite 2250\nPanama City, FL 32401"
+    },
+    "FL-03": {
+      "name": "Rep. Kat Cammack",
+      "office": "District Office (Gainesville)",
+      "address": "Rep. Kat Cammack\n5550 NW 111th Boulevard, Suite A\nGainesville, FL 32653"
+    },
+    "FL-04": {
+      "name": "Rep. Aaron Bean",
+      "office": "District Office (Fleming Island)",
+      "address": "Rep. Aaron Bean\n4465-6 US Highway 17\nFleming Island, FL 32003"
+    },
+    "FL-05": {
+      "name": "Rep. John H. Rutherford",
+      "office": "District Office (Jacksonville)",
+      "address": "Rep. John H. Rutherford\n4130 Salisbury Road, Suite 2500\nJacksonville, FL 32216"
+    },
+    "FL-06": {
+      "name": "Rep. Randy Fine",
+      "office": "District Office (Palm Coast)",
+      "address": "Rep. Randy Fine\n31 Lupi Court, Suite 130\nPalm Coast, FL 32137-4761"
+    },
+    "FL-07": {
+      "name": "Rep. Cory Mills",
+      "office": "District Office (Port Orange)",
+      "address": "Rep. Cory Mills\n1000 City Center Circle\nPort Orange, FL 32129"
+    },
+    "FL-08": {
+      "name": "Rep. Mike Haridopolos",
+      "office": "District Office (Melbourne)",
+      "address": "Rep. Mike Haridopolos\n2725 Judge Fran Jamieson Way\nMelbourne, FL 32940"
+    },
+    "FL-09": {
+      "name": "Rep. Darren Soto",
+      "office": "District Office (Kissimmee)",
+      "address": "Rep. Darren Soto\n804 Bryan St.\nKissimmee, FL 34741"
+    },
+    "FL-10": {
+      "name": "Rep. Maxwell Frost",
+      "office": "District Office (Orlando)",
+      "address": "Rep. Maxwell Frost\n617 N. Magnolia Ave.\nOrlando, FL 32801"
+    },
+    "FL-11": {
+      "name": "Rep. Daniel Webster",
+      "office": "District Office (The Villages)",
+      "address": "Rep. Daniel Webster\n8015 E County Rd 466, Suite B\nThe Villages, FL 32162"
+    },
+    "FL-12": {
+      "name": "Rep. Gus M. Bilirakis",
+      "office": "District Office (Inverness)",
+      "address": "Rep. Gus M. Bilirakis\n212 W Main Street, Suite 208A\nInverness, FL 34450"
+    },
+    "FL-13": {
+      "name": "Rep. Anna Paulina Luna",
+      "office": "District Office (Seminole)",
+      "address": "Rep. Anna Paulina Luna\n9200 113th St. N., Suite 305\nSeminole, FL 33772"
+    },
+    "FL-14": {
+      "name": "Rep. Kathy Castor",
+      "office": "District Office (Tampa)",
+      "address": "Rep. Kathy Castor\n4144 N. Armenia Ave., Suite 300\nTampa, FL 33607"
+    },
+    "FL-15": {
+      "name": "Rep. Laurel M. Lee",
+      "office": "District Office (Tampa)",
+      "address": "Rep. Laurel M. Lee\n17425 Bridge Hill Court, Suite 203\nTampa, FL 33647"
+    },
+    "FL-16": {
+      "name": "Rep. Vern Buchanan",
+      "office": "District Office (Brandon)",
+      "address": "Rep. Vern Buchanan\n510 Vonderburg Drive, Suite 303\nBrandon, FL 33511"
+    },
+    "FL-17": {
+      "name": "Rep. W. Gregory Steube",
+      "office": "District Office (Punta Gorda)",
+      "address": "Rep. W. Gregory Steube\n226 Taylor St, Suite 230\nPunta Gorda, FL 33950-4457"
+    },
+    "FL-18": {
+      "name": "Rep. Scott Franklin",
+      "office": "District Office (Lakeland)",
+      "address": "Rep. Scott Franklin\n124 S. Florida Avenue, Suite 304\nLakeland, FL 33801"
+    },
+    "FL-19": {
+      "name": "Rep. Byron Donalds",
+      "office": "District Office (Cape Coral)",
+      "address": "Rep. Byron Donalds\n1039 SE 9th Ave, Suite 308\nCape Coral, FL 33990"
+    },
+    "FL-21": {
+      "name": "Rep. Brian J. Mast",
+      "office": "District Office (Port St. Lucie)",
+      "address": "Rep. Brian J. Mast\n121 SW. Port St. Lucie Blvd.\nPort St. Lucie, FL 34984"
+    },
+    "FL-22": {
+      "name": "Rep. Lois Frankel",
+      "office": "District Office (Delray Beach)",
+      "address": "Rep. Lois Frankel\n7499 West Atlantic Ave, Unit 206\nDelray Beach, FL 33446"
+    },
+    "FL-23": {
+      "name": "Rep. Jared Moskowitz",
+      "office": "District Office (Coral Springs)",
+      "address": "Rep. Jared Moskowitz\n9500 W. Sample Road, Suite 201\nCoral Springs, FL 33065"
+    },
+    "FL-24": {
+      "name": "Rep. Frederica S. Wilson",
+      "office": "District Office (West Park)",
+      "address": "Rep. Frederica S. Wilson\n1965 South State Road 7\nWest Park, FL 33023"
+    },
+    "FL-25": {
+      "name": "Rep. Debbie Wasserman Schultz",
+      "office": "District Office (Sunrise)",
+      "address": "Rep. Debbie Wasserman Schultz\n777 Sawgrass Corporate Parkway\nSunrise, FL 33325"
+    },
+    "FL-26": {
+      "name": "Rep. Mario Diaz-Balart",
+      "office": "District Office (Doral)",
+      "address": "Rep. Mario Diaz-Balart\n8669 NW. 36th St., Suite 100\nDoral, FL 33166"
+    },
+    "FL-27": {
+      "name": "Rep. Maria Elvira Salazar",
+      "office": "District Office (Miami)",
+      "address": "Rep. Maria Elvira Salazar\n5725 SW 8th St, Suite 200\nMiami, FL 33144"
+    },
+    "FL-28": {
+      "name": "Rep. Carlos A. Gimenez",
+      "office": "District Office (Key West)",
+      "address": "Rep. Carlos A. Gimenez\n1100 Simonton St., Room 1-213\nKey West, FL 33040"
+    },
+    "GA-01": {
+      "name": "Rep. Earl L. \"Buddy\" Carter",
+      "office": "District Office (Savannah)",
+      "address": "Rep. Earl L. \"Buddy\" Carter\n6602 Abercorn St., Suite 105B\nSavannah, GA 31405"
+    },
+    "GA-02": {
+      "name": "Rep. Sanford D. Bishop, Jr.",
+      "office": "District Office (Albany)",
+      "address": "Rep. Sanford D. Bishop, Jr.\n323 Pine Ave, Suite 400\nAlbany, GA 31701-2596"
+    },
+    "GA-03": {
+      "name": "Rep. Brian Jack",
+      "office": "District Office (Newnan)",
+      "address": "Rep. Brian Jack\n1601 E HWY 34, Suite B\nNewnan, GA 30265"
+    },
+    "GA-04": {
+      "name": "Rep. Henry C. \"Hank\" Johnson, Jr.",
+      "office": "District Office (Decatur)",
+      "address": "Rep. Henry C. \"Hank\" Johnson, Jr.\n5240 Snapfinger Park Drive, Ste 140\nDecatur, GA 30035"
+    },
+    "GA-05": {
+      "name": "Rep. Nikema Williams",
+      "office": "District Office (Atlanta)",
+      "address": "Rep. Nikema Williams\n100 Peachtree Street Northwest, Suite 1920\nAtlanta, GA 30303"
+    },
+    "GA-06": {
+      "name": "Rep. Lucy McBath",
+      "office": "District Office (Atlanta)",
+      "address": "Rep. Lucy McBath\n3330 Cumberland Boulevard SE, Suite 610\nAtlanta, GA 30339"
+    },
+    "GA-07": {
+      "name": "Rep. Richard McCormick",
+      "office": "District Office (Cumming)",
+      "address": "Rep. Richard McCormick\n115 W Court House Square\nCumming, GA 30040"
+    },
+    "GA-08": {
+      "name": "Rep. Austin Scott",
+      "office": "District Office (Tifton)",
+      "address": "Rep. Austin Scott\n127-B N. Central Ave.\nTifton, GA 31794"
+    },
+    "GA-09": {
+      "name": "Rep. Andrew S. Clyde",
+      "office": "District Office (Gainesville)",
+      "address": "Rep. Andrew S. Clyde\n210 Washington St NW, Suite 202\nGainesville, GA 30501"
+    },
+    "GA-10": {
+      "name": "Rep. Mike Collins",
+      "office": "District Office (Monroe)",
+      "address": "Rep. Mike Collins\n100 Court St.\nMonroe, GA 30655"
+    },
+    "GA-11": {
+      "name": "Rep. Barry Loudermilk",
+      "office": "District Office (Cartersville)",
+      "address": "Rep. Barry Loudermilk\n135 W. Cherokee Ave., Suite 122\nCartersville, GA 30120"
+    },
+    "GA-12": {
+      "name": "Rep. Rick W. Allen",
+      "office": "District Office (Dublin)",
+      "address": "Rep. Rick W. Allen\n100 S. Church St.\nDublin, GA 31021"
+    },
+    "GA-13": {
+      "name": "Rep. Everton Blair Jr.",
+      "office": "Local Office Not Listed (check house.gov)",
+      "address": "Rep. Everton Blair Jr.\n[Local district office not yet listed — look up at house.gov]"
+    },
+    "GA-14": {
+      "name": "Rep. Clay Fuller",
+      "office": "District Office (Dalton)",
+      "address": "Rep. Clay Fuller\nP.O. Box 829\nDalton, GA 30722"
+    },
+    "GU-AL": {
+      "name": "Rep. James C. Moylan",
+      "office": "District Office (Hagatna)",
+      "address": "Rep. James C. Moylan\n330 Hernan Cortez Avenue, Suite 300\nHagatna, GU 96910"
+    },
+    "HI-01": {
+      "name": "Rep. Ed Case",
+      "office": "District Office (Honolulu)",
+      "address": "Rep. Ed Case\n1003 Bishop Street, Suite 1110\nHonolulu, HI 96813"
+    },
+    "HI-02": {
+      "name": "Rep. Jill N. Tokuda",
+      "office": "District Office (Honolulu)",
+      "address": "Rep. Jill N. Tokuda\n1001 Bishop St., Suite 1503\nHonolulu, HI 96813"
+    },
+    "IA-01": {
+      "name": "Rep. Mariannette Miller-Meeks",
+      "office": "District Office (Indianola)",
+      "address": "Rep. Mariannette Miller-Meeks\n126 N Howard Street\nIndianola, IA 50125"
+    },
+    "IA-02": {
+      "name": "Rep. Ashley Hinson",
+      "office": "District Office (Waterloo)",
+      "address": "Rep. Ashley Hinson\n531 Commercial St., Suite 302\nWaterloo, IA 50701"
+    },
+    "IA-03": {
+      "name": "Rep. Zachary Nunn",
+      "office": "District Office (Des Moines)",
+      "address": "Rep. Zachary Nunn\n400 Locust Street, Suite 250\nDes Moines, IA 50309"
+    },
+    "IA-04": {
+      "name": "Rep. Randy Feenstra",
+      "office": "District Office (Fort Dodge)",
+      "address": "Rep. Randy Feenstra\n723 Central Avenue\nFort Dodge, IA 50501"
+    },
+    "ID-01": {
+      "name": "Rep. Russ Fulcher",
+      "office": "District Office (Lewiston)",
+      "address": "Rep. Russ Fulcher\n313 D St, Suite 107\nLewiston, ID 83501-1894"
+    },
+    "ID-02": {
+      "name": "Rep. Michael K. Simpson",
+      "office": "District Office (Boise)",
+      "address": "Rep. Michael K. Simpson\n802 W. Bannock, Suite 600\nBoise, ID 83702"
+    },
+    "IL-01": {
+      "name": "Rep. Jonathan L. Jackson",
+      "office": "District Office (Chicago)",
+      "address": "Rep. Jonathan L. Jackson\n435 E. 35th Street\nChicago, IL 60616"
+    },
+    "IL-02": {
+      "name": "Rep. Robin L. Kelly",
+      "office": "District Office (Matteson)",
+      "address": "Rep. Robin L. Kelly\n600 Town Center Road, Suite 505\nMatteson, IL 60443"
+    },
+    "IL-03": {
+      "name": "Rep. Delia C. Ramirez",
+      "office": "District Office (West Chicago)",
+      "address": "Rep. Delia C. Ramirez\n946 N Neltnor Blvd, Suite 104\nWest Chicago, IL 60185"
+    },
+    "IL-04": {
+      "name": "Rep. Jesús G. \"Chuy\" García",
+      "office": "District Office (Melrose Park)",
+      "address": "Rep. Jesús G. \"Chuy\" García\n125 N 19th Ave, Suite A\nMelrose Park, IL 60160"
+    },
+    "IL-05": {
+      "name": "Rep. Mike Quigley",
+      "office": "District Office (Chicago)",
+      "address": "Rep. Mike Quigley\n1925 N. Clybourn Ave.\nChicago, IL 60614"
+    },
+    "IL-06": {
+      "name": "Rep. Sean Casten",
+      "office": "District Office (Glen Ellyn)",
+      "address": "Rep. Sean Casten\n800 Roosevelt Road, Suite 204\nGlen Ellyn, IL 60137"
+    },
+    "IL-07": {
+      "name": "Rep. Danny K. Davis",
+      "office": "District Office (Chicago)",
+      "address": "Rep. Danny K. Davis\n2815 W. Fifth Avenue\nChicago, IL 60612"
+    },
+    "IL-08": {
+      "name": "Rep. Raja Krishnamoorthi",
+      "office": "District Office (Schaumburg)",
+      "address": "Rep. Raja Krishnamoorthi\n1701 E. Woodfield Rd., Suite 704\nSchaumburg, IL 60173"
+    },
+    "IL-09": {
+      "name": "Rep. Janice D. Schakowsky",
+      "office": "District Office (Skokie)",
+      "address": "Rep. Janice D. Schakowsky\n4500 Oakton Street\nSkokie, IL 60076"
+    },
+    "IL-10": {
+      "name": "Rep. Bradley Scott Schneider",
+      "office": "District Office (Lincolnshire)",
+      "address": "Rep. Bradley Scott Schneider\n111 Barclay Blvd., Suite 200\nLincolnshire, IL 60069"
+    },
+    "IL-11": {
+      "name": "Rep. Bill Foster",
+      "office": "District Office (Huntley)",
+      "address": "Rep. Bill Foster\n11187 E Dundee Rd, Suite 101\nHuntley, IL 60142"
+    },
+    "IL-12": {
+      "name": "Rep. Mike Bost",
+      "office": "District Office (Mascoutah)",
+      "address": "Rep. Mike Bost\n205 East Harnett Street\nMascoutah, IL 62258"
+    },
+    "IL-13": {
+      "name": "Rep. Nikki Budzinski",
+      "office": "District Office (Champaign)",
+      "address": "Rep. Nikki Budzinski\n44 East Main Street, Suite 205\nChampaign, IL 61820"
+    },
+    "IL-14": {
+      "name": "Rep. Lauren Underwood",
+      "office": "District Office (Joliet)",
+      "address": "Rep. Lauren Underwood\n116 N. Chicago Street, Suite 201\nJoliet, IL 60432"
+    },
+    "IL-15": {
+      "name": "Rep. Mary E. Miller",
+      "office": "District Office (Mahomet)",
+      "address": "Rep. Mary E. Miller\n604 East Main Street, Suite G\nMahomet, IL 61853"
+    },
+    "IL-16": {
+      "name": "Rep. Darin LaHood",
+      "office": "District Office (Peoria)",
+      "address": "Rep. Darin LaHood\n100 NE Monroe St., Room 100\nPeoria, IL 61602"
+    },
+    "IL-17": {
+      "name": "Rep. Eric Sorensen",
+      "office": "District Office (Rockford)",
+      "address": "Rep. Eric Sorensen\n401 E. State Street, Ground Floor\nRockford, IL 61104"
+    },
+    "IN-01": {
+      "name": "Rep. Frank J. Mrvan",
+      "office": "District Office (Merrillville)",
+      "address": "Rep. Frank J. Mrvan\n8001 Broadway, Suite 201\nMerrillville, IN 46410"
+    },
+    "IN-02": {
+      "name": "Rep. Rudy Yakym III",
+      "office": "District Office (Mishawaka)",
+      "address": "Rep. Rudy Yakym III\n2410 Grape Road, Suite 2A\nMishawaka, IN 46545"
+    },
+    "IN-03": {
+      "name": "Rep. Marlin A. Stutzman",
+      "office": "District Office (Fort Wayne)",
+      "address": "Rep. Marlin A. Stutzman\n6714 Pointe Inverness Way\nFort Wayne, IN 46804"
+    },
+    "IN-04": {
+      "name": "Rep. James R. Baird",
+      "office": "District Office (Danville)",
+      "address": "Rep. James R. Baird\n355 S Washington St, Suite 210\nDanville, IN 46122-1779"
+    },
+    "IN-05": {
+      "name": "Rep. Victoria Spartz",
+      "office": "District Office (Noblesville)",
+      "address": "Rep. Victoria Spartz\n5540 Pebble Village Lane, Suite 400\nNoblesville, IN 46062"
+    },
+    "IN-06": {
+      "name": "Rep. Jefferson Shreve",
+      "office": "District Office (Richmond)",
+      "address": "Rep. Jefferson Shreve\n50 N Fifth St, 2nd Floor\nRichmond, IN 47374"
+    },
+    "IN-07": {
+      "name": "Rep. André Carson",
+      "office": "District Office (Indianapolis)",
+      "address": "Rep. André Carson\n300 E. Fall Creek Pkwy N Dr., Suite 300\nIndianapolis, IN 46205"
+    },
+    "IN-08": {
+      "name": "Rep. Mark B. Messmer",
+      "office": "District Office (Evansville)",
+      "address": "Rep. Mark B. Messmer\n20 NW Third St, Suite 1230\nEvansville, IN 47708"
+    },
+    "IN-09": {
+      "name": "Rep. Erin Houchin",
+      "office": "District Office (Salem)",
+      "address": "Rep. Erin Houchin\n104 W Hackberry St\nSalem, IN 47167"
+    },
+    "KS-01": {
+      "name": "Rep. Tracey Mann",
+      "office": "District Office (Manhattan)",
+      "address": "Rep. Tracey Mann\n317 Houston Street, Suite A\nManhattan, KS 66502"
+    },
+    "KS-02": {
+      "name": "Rep. Derek Schmidt",
+      "office": "District Office (Pittsburg)",
+      "address": "Rep. Derek Schmidt\n402 N Broadway St, Suite B\nPittsburg, KS 66762"
+    },
+    "KS-03": {
+      "name": "Rep. Sharice Davids",
+      "office": "District Office (Overland Park)",
+      "address": "Rep. Sharice Davids\n9200 Indian Creek Parkway, Suite 562\nOverland Park, KS 66210"
+    },
+    "KS-04": {
+      "name": "Rep. Ron Estes",
+      "office": "District Office (Wichita)",
+      "address": "Rep. Ron Estes\n7701 E. Kellogg, Ste. 510\nWichita, KS 67207"
+    },
+    "KY-01": {
+      "name": "Rep. James Comer",
+      "office": "District Office (Paducah)",
+      "address": "Rep. James Comer\n300 S. 3rd St.\nPaducah, KY 42003"
+    },
+    "KY-02": {
+      "name": "Rep. Brett Guthrie",
+      "office": "District Office (Bowling Green)",
+      "address": "Rep. Brett Guthrie\n996 Wilkinson Trce., Suite B2\nBowling Green, KY 42103"
+    },
+    "KY-03": {
+      "name": "Rep. Morgan McGarvey",
+      "office": "District Office (Louisville)",
+      "address": "Rep. Morgan McGarvey\n600 Dr Martin Luther King Jr Pl, Suite 216\nLouisville, KY 40202"
+    },
+    "KY-04": {
+      "name": "Rep. Thomas Massie",
+      "office": "District Office (Crescent Springs)",
+      "address": "Rep. Thomas Massie\n541 Buttermilk Pike, Suite 208\nCrescent Springs, KY 41017"
+    },
+    "KY-05": {
+      "name": "Rep. Harold Rogers",
+      "office": "District Office (Hazard)",
+      "address": "Rep. Harold Rogers\n48 S. KY Hwy. 15\nHazard, KY 41701"
+    },
+    "KY-06": {
+      "name": "Rep. Andy Barr",
+      "office": "District Office (Lexington)",
+      "address": "Rep. Andy Barr\n2709 Old Rosebud Rd., Ste. 100\nLexington, KY 40509"
+    },
+    "LA-01": {
+      "name": "Rep. Steve Scalise",
+      "office": "District Office (Mandeville)",
+      "address": "Rep. Steve Scalise\n21454 Koop Drive, Suite 2C\nMandeville, LA 70471"
+    },
+    "LA-02": {
+      "name": "Rep. Troy A. Carter",
+      "office": "District Office (Gretna)",
+      "address": "Rep. Troy A. Carter\n200 Derbigny St, Suite 3200\nGretna, LA 70053"
+    },
+    "LA-03": {
+      "name": "Rep. Clay Higgins",
+      "office": "District Office (Lafayette)",
+      "address": "Rep. Clay Higgins\n600 Jefferson Street, Suite 808\nLafayette, LA 70501"
+    },
+    "LA-04": {
+      "name": "Rep. Mike Johnson",
+      "office": "District Office (Bossier City)",
+      "address": "Rep. Mike Johnson\n2250 Hospital Dr., Suite 248\nBossier City, LA 71111"
+    },
+    "LA-05": {
+      "name": "Rep. Julia Letlow",
+      "office": "District Office (Amite)",
+      "address": "Rep. Julia Letlow\n109 E. Oak Street\nAmite, LA 70422"
+    },
+    "LA-06": {
+      "name": "Rep. Cleo Fields",
+      "office": "District Office (Baton Rouge)",
+      "address": "Rep. Cleo Fields\n700 North 10th St, Fourth Floor\nBaton Rouge, LA 70802"
+    },
+    "MA-01": {
+      "name": "Rep. Richard E. Neal",
+      "office": "District Office (Pittsfield)",
+      "address": "Rep. Richard E. Neal\n78 Center St.\nPittsfield, MA 01201"
+    },
+    "MA-02": {
+      "name": "Rep. James P. McGovern",
+      "office": "District Office (Leominster)",
+      "address": "Rep. James P. McGovern\n24 Church St., Room 27\nLeominster, MA 01453"
+    },
+    "MA-03": {
+      "name": "Rep. Lori Trahan",
+      "office": "District Office (Lowell)",
+      "address": "Rep. Lori Trahan\n126 John St, Suite 12\nLowell, MA 01852-1152"
+    },
+    "MA-04": {
+      "name": "Rep. Jake Auchincloss",
+      "office": "District Office (Newton)",
+      "address": "Rep. Jake Auchincloss\n29 Crafts St., Suite 375\nNewton, MA 02458"
+    },
+    "MA-05": {
+      "name": "Rep. Katherine M. Clark",
+      "office": "District Office (Malden)",
+      "address": "Rep. Katherine M. Clark\n157 Pleasant St, Suite 4\nMalden, MA 02148"
+    },
+    "MA-06": {
+      "name": "Rep. Seth Moulton",
+      "office": "District Office (Salem)",
+      "address": "Rep. Seth Moulton\n21 Front St.\nSalem, MA 01970"
+    },
+    "MA-07": {
+      "name": "Rep. Ayanna Pressley",
+      "office": "District Office (Boston)",
+      "address": "Rep. Ayanna Pressley\n50 Redfield Street, Suite 302\nBoston, MA 02122"
+    },
+    "MA-08": {
+      "name": "Rep. Stephen F. Lynch",
+      "office": "District Office (Brockton)",
+      "address": "Rep. Stephen F. Lynch\n37 Belmont Street, 2nd Floor, Suite 3\nBrockton, MA 02301"
+    },
+    "MA-09": {
+      "name": "Rep. William R. Keating",
+      "office": "District Office (New Bedford)",
+      "address": "Rep. William R. Keating\n128 Union Street, Suite 103\nNew Bedford, MA 02740"
+    },
+    "MD-01": {
+      "name": "Rep. Andy Harris",
+      "office": "District Office (Bel Air)",
+      "address": "Rep. Andy Harris\n15 E. Churchville Rd., Suite 102B\nBel Air, MD 21014"
+    },
+    "MD-02": {
+      "name": "Rep. Johnny Olszewski, Jr.",
+      "office": "District Office (Towson)",
+      "address": "Rep. Johnny Olszewski, Jr.\n110 West Rd, Suite 420\nTowson, MD 21204"
+    },
+    "MD-03": {
+      "name": "Rep. Sarah Elfreth",
+      "office": "District Office (Columbia)",
+      "address": "Rep. Sarah Elfreth\n10440 Little Patuxent Pkwy, Suite 550\nColumbia, MD 21044"
+    },
+    "MD-04": {
+      "name": "Rep. Glenn Ivey",
+      "office": "District Office (Landover)",
+      "address": "Rep. Glenn Ivey\n4301 Garden City Dr., Suite 405\nLandover, MD 20785"
+    },
+    "MD-05": {
+      "name": "Rep. Steny H. Hoyer",
+      "office": "District Office (Greenbelt)",
+      "address": "Rep. Steny H. Hoyer\n6500 Cherrywood Ln., Suite 310\nGreenbelt, MD 20770"
+    },
+    "MD-06": {
+      "name": "Rep. April McClain Delaney",
+      "office": "District Office (Frederick)",
+      "address": "Rep. April McClain Delaney\n30 W. Patrick St., Suite 505\nFrederick, MD 21701"
+    },
+    "MD-07": {
+      "name": "Rep. Kweisi Mfume",
+      "office": "District Office (Baltimore)",
+      "address": "Rep. Kweisi Mfume\n1010 Park Avenue, Suite 105\nBaltimore, MD 21201"
+    },
+    "MD-08": {
+      "name": "Rep. Jamie Raskin",
+      "office": "District Office (Rockville)",
+      "address": "Rep. Jamie Raskin\n51 Monroe St., Suite 503\nRockville, MD 20850"
+    },
+    "ME-01": {
+      "name": "Rep. Chellie Pingree",
+      "office": "District Office (Portland)",
+      "address": "Rep. Chellie Pingree\n2 Portland Fish Pier, Suite 304\nPortland, ME 04101"
+    },
+    "ME-02": {
+      "name": "Rep. Jared F. Golden",
+      "office": "District Office (Bangor)",
+      "address": "Rep. Jared F. Golden\n6 State St, Suite 101\nBangor, ME 04401-5112"
+    },
+    "MI-01": {
+      "name": "Rep. Jack Bergman",
+      "office": "District Office (Traverse City)",
+      "address": "Rep. Jack Bergman\n1396 Douglas Drive, Suite 22B\nTraverse City, MI 49696"
+    },
+    "MI-02": {
+      "name": "Rep. John R. Moolenaar",
+      "office": "District Office (Clare)",
+      "address": "Rep. John R. Moolenaar\n431 North McEwan Street\nClare, MI 48617"
+    },
+    "MI-03": {
+      "name": "Rep. Hillary J. Scholten",
+      "office": "District Office (Grand Rapids)",
+      "address": "Rep. Hillary J. Scholten\n110 Michigan Street NW\nGrand Rapids, MI 49503"
+    },
+    "MI-04": {
+      "name": "Rep. Bill Huizenga",
+      "office": "District Office (Portage)",
+      "address": "Rep. Bill Huizenga\n5228 Lovers Lane, Suite 108\nPortage, MI 49002"
+    },
+    "MI-05": {
+      "name": "Rep. Tim Walberg",
+      "office": "District Office (Jackson)",
+      "address": "Rep. Tim Walberg\n401 W. Michigan Ave.\nJackson, MI 49201"
+    },
+    "MI-06": {
+      "name": "Rep. Debbie Dingell",
+      "office": "District Office (Ann Arbor)",
+      "address": "Rep. Debbie Dingell\n2006 Hogback Road, Suite 7\nAnn Arbor, MI 48105"
+    },
+    "MI-07": {
+      "name": "Rep. Tom Barrett",
+      "office": "District Office (Lansing)",
+      "address": "Rep. Tom Barrett\n328 W Ottawa St, Suite A\nLansing, MI 48933"
+    },
+    "MI-08": {
+      "name": "Rep. Kristen McDonald Rivet",
+      "office": "District Office (Flint)",
+      "address": "Rep. Kristen McDonald Rivet\n601 Saginaw St, Suite 403\nFlint, MI 48502"
+    },
+    "MI-09": {
+      "name": "Rep. Lisa C. McClain",
+      "office": "District Office (Lake Orion)",
+      "address": "Rep. Lisa C. McClain\n30 N Broadway St.\nLake Orion, MI 48362"
+    },
+    "MI-10": {
+      "name": "Rep. John James",
+      "office": "District Office (Warren)",
+      "address": "Rep. John James\n30500 Van Dyke Avenue, Suite 306\nWarren, MI 48093"
+    },
+    "MI-11": {
+      "name": "Rep. Haley M. Stevens",
+      "office": "District Office (Farmington Hills)",
+      "address": "Rep. Haley M. Stevens\n30500 Northwestern Highway, Suite 525\nFarmington Hills, MI 48334"
+    },
+    "MI-12": {
+      "name": "Rep. Rashida Tlaib",
+      "office": "District Office (Southfield)",
+      "address": "Rep. Rashida Tlaib\n26080 Berg Rd.\nSouthfield, MI 48033"
+    },
+    "MI-13": {
+      "name": "Rep. Shri Thanedar",
+      "office": "District Office (Detroit)",
+      "address": "Rep. Shri Thanedar\n400 Monroe Street, Suite 420\nDetroit, MI 48226"
+    },
+    "MN-01": {
+      "name": "Rep. Brad Finstad",
+      "office": "District Office (Rochester)",
+      "address": "Rep. Brad Finstad\n2746 Superior Drive NW, Suite 100\nRochester, MN 55901"
+    },
+    "MN-02": {
+      "name": "Rep. Angie Craig",
+      "office": "District Office (Eagan)",
+      "address": "Rep. Angie Craig\n1915 Plaza Dr., Suite 202\nEagan, MN 55122"
+    },
+    "MN-03": {
+      "name": "Rep. Kelly Morrison",
+      "office": "District Office (Plymouth)",
+      "address": "Rep. Kelly Morrison\n3033 Campus Dr., Suite W105\nPlymouth, MN 55441"
+    },
+    "MN-04": {
+      "name": "Rep. Betty McCollum",
+      "office": "District Office (St. Paul)",
+      "address": "Rep. Betty McCollum\n661 LaSalle Street, Suite 110\nSt. Paul, MN 55114"
+    },
+    "MN-05": {
+      "name": "Rep. Ilhan Omar",
+      "office": "District Office (Minneapolis)",
+      "address": "Rep. Ilhan Omar\n310 E 38th St, Suite 222\nMinneapolis, MN 55409"
+    },
+    "MN-06": {
+      "name": "Rep. Tom Emmer",
+      "office": "District Office (Otsego)",
+      "address": "Rep. Tom Emmer\n9201 Quaday Ave. NE, Suite 206\nOtsego, MN 55330"
+    },
+    "MN-07": {
+      "name": "Rep. Michelle Fischbach",
+      "office": "District Office (Willmar)",
+      "address": "Rep. Michelle Fischbach\n2211 1st Street S, Suite 190\nWillmar, MN 56201"
+    },
+    "MN-08": {
+      "name": "Rep. Pete Stauber",
+      "office": "District Office (Brainerd)",
+      "address": "Rep. Pete Stauber\n501 Laurel St\nBrainerd, MN 56401-3595"
+    },
+    "MO-01": {
+      "name": "Rep. Wesley Bell",
+      "office": "District Office (St. Louis)",
+      "address": "Rep. Wesley Bell\n1191 Dr. M.L. King Dr.\nSt. Louis, MO 63101"
+    },
+    "MO-02": {
+      "name": "Rep. Ann Wagner",
+      "office": "District Office (Ballwin)",
+      "address": "Rep. Ann Wagner\n301 Sovereign Ct., Suite 201\nBallwin, MO 63011"
+    },
+    "MO-03": {
+      "name": "Rep. Robert F. Onder, Jr.",
+      "office": "District Office (Cottleville)",
+      "address": "Rep. Robert F. Onder, Jr.\n5330 Highway N\nCottleville, MO 63304"
+    },
+    "MO-04": {
+      "name": "Rep. Mark Alford",
+      "office": "District Office (Raymore)",
+      "address": "Rep. Mark Alford\n1272 West Foxwood Dr.\nRaymore, MO 64083"
+    },
+    "MO-05": {
+      "name": "Rep. Emanuel Cleaver",
+      "office": "District Office (Independence)",
+      "address": "Rep. Emanuel Cleaver\n411 W Maple Ave, Suite F\nIndependence, MO 64050-2840"
+    },
+    "MO-06": {
+      "name": "Rep. Sam Graves",
+      "office": "District Office (St. Joseph)",
+      "address": "Rep. Sam Graves\n411 Jules St., Room 111\nSt. Joseph, MO 64501"
+    },
+    "MO-07": {
+      "name": "Rep. Eric Burlison",
+      "office": "District Office (Joplin)",
+      "address": "Rep. Eric Burlison\n2727 E. 32nd Street, Suite 2\nJoplin, MO 64804"
+    },
+    "MO-08": {
+      "name": "Rep. Jason Smith",
+      "office": "District Office (Cape Girardeau)",
+      "address": "Rep. Jason Smith\n2502 Tanner Dr., Suite 205\nCape Girardeau, MO 63703"
+    },
+    "MP-AL": {
+      "name": "Rep. Kimberlyn King-Hinds",
+      "office": "District Office (Saipan)",
+      "address": "Rep. Kimberlyn King-Hinds\nP.O. Box 504879\nSaipan, MP 96950"
+    },
+    "MS-01": {
+      "name": "Rep. Trent Kelly",
+      "office": "District Office (Columbus)",
+      "address": "Rep. Trent Kelly\n318 N. 7th St., Suite D\nColumbus, MS 39701"
+    },
+    "MS-02": {
+      "name": "Rep. Bennie G. Thompson",
+      "office": "District Office (Bolton)",
+      "address": "Rep. Bennie G. Thompson\n107 W. Madison St.\nBolton, MS 39041"
+    },
+    "MS-03": {
+      "name": "Rep. Michael Guest",
+      "office": "District Office (Brandon)",
+      "address": "Rep. Michael Guest\n308 B East Government Street\nBrandon, MS 39042"
+    },
+    "MS-04": {
+      "name": "Rep. Mike Ezell",
+      "office": "District Office (Hattiesburg)",
+      "address": "Rep. Mike Ezell\n641 Main Street, Suite 142\nHattiesburg, MS 39401"
+    },
+    "MT-01": {
+      "name": "Rep. Ryan K. Zinke",
+      "office": "District Office (Bozeman)",
+      "address": "Rep. Ryan K. Zinke\n601 Nikles Drive, #5\nBozeman, MT 59715"
+    },
+    "MT-02": {
+      "name": "Rep. Troy Downing",
+      "office": "District Office (Billings)",
+      "address": "Rep. Troy Downing\n401 North 31st St, Suite 770\nBillings, MT 59101"
+    },
+    "NC-01": {
+      "name": "Rep. Donald G. Davis",
+      "office": "District Office (Elizabeth City)",
+      "address": "Rep. Donald G. Davis\n306 E. Colonial Ave\nElizabeth City, NC 27809"
+    },
+    "NC-02": {
+      "name": "Rep. Deborah K. Ross",
+      "office": "District Office (Raleigh)",
+      "address": "Rep. Deborah K. Ross\n300 Fayetteville Street, P.O. Box 1548\nRaleigh, NC 27602"
+    },
+    "NC-03": {
+      "name": "Rep. Gregory F. Murphy",
+      "office": "District Office (Greenville)",
+      "address": "Rep. Gregory F. Murphy\n1105 Corporate Drive, Suite C\nGreenville, NC 27858"
+    },
+    "NC-04": {
+      "name": "Rep. Valerie P. Foushee",
+      "office": "District Office (Durham)",
+      "address": "Rep. Valerie P. Foushee\n2605 Meridian Parkway, Suite 110\nDurham, NC 27713"
+    },
+    "NC-05": {
+      "name": "Rep. Virginia Foxx",
+      "office": "District Office (Boone)",
+      "address": "Rep. Virginia Foxx\n400 Shadowline Dr., Suite 205\nBoone, NC 28607"
+    },
+    "NC-06": {
+      "name": "Rep. Addison P. McDowell",
+      "office": "District Office (Lexington)",
+      "address": "Rep. Addison P. McDowell\n30 E. 1st Ave\nLexington, NC 27292"
+    },
+    "NC-07": {
+      "name": "Rep. David Rouzer",
+      "office": "District Office (Bolivia)",
+      "address": "Rep. David Rouzer\n310 Government Center Dr., Unit 1\nBolivia, NC 28422"
+    },
+    "NC-08": {
+      "name": "Rep. Mark Harris",
+      "office": "District Office (Monroe)",
+      "address": "Rep. Mark Harris\n300 North Main St\nMonroe, NC 28112"
+    },
+    "NC-09": {
+      "name": "Rep. Richard Hudson",
+      "office": "District Office (Fayetteville)",
+      "address": "Rep. Richard Hudson\n225 Green Street, Suite 202\nFayetteville, NC 28301"
+    },
+    "NC-10": {
+      "name": "Rep. Pat Harrigan",
+      "office": "District Office (Hickory)",
+      "address": "Rep. Pat Harrigan\n800 17th St NW, Suite G467\nHickory, NC 28601"
+    },
+    "NC-11": {
+      "name": "Rep. Chuck Edwards",
+      "office": "District Office (Hendersonville)",
+      "address": "Rep. Chuck Edwards\n200 North Grove Street, Suite 121\nHendersonville, NC 28792"
+    },
+    "NC-12": {
+      "name": "Rep. Alma S. Adams",
+      "office": "District Office (Charlotte)",
+      "address": "Rep. Alma S. Adams\n10815 David Taylor Dr., Suite 100\nCharlotte, NC 28262"
+    },
+    "NC-13": {
+      "name": "Rep. Brad Knott",
+      "office": "District Office (Garner)",
+      "address": "Rep. Brad Knott\n12450 Cleveland Road, Suite 203\nGarner, NC 27529"
+    },
+    "NC-14": {
+      "name": "Rep. Tim Moore",
+      "office": "District Office (Gastonia)",
+      "address": "Rep. Tim Moore\n128 West Main Ave\nGastonia, NC 28052"
+    },
+    "ND-AL": {
+      "name": "Rep. Julie Fedorchak",
+      "office": "District Office (Bismarck)",
+      "address": "Rep. Julie Fedorchak\n220 E Rosser Ave, Room 228\nBismarck, ND 58501"
+    },
+    "NE-01": {
+      "name": "Rep. Mike Flood",
+      "office": "District Office (Lincoln)",
+      "address": "Rep. Mike Flood\n301 South 13th Street, Suite 100\nLincoln, NE 68508"
+    },
+    "NE-02": {
+      "name": "Rep. Don Bacon",
+      "office": "District Office (Omaha)",
+      "address": "Rep. Don Bacon\n13906 Gold Circle, Suite 101\nOmaha, NE 68144"
+    },
+    "NE-03": {
+      "name": "Rep. Adrian Smith",
+      "office": "District Office (Grand Island)",
+      "address": "Rep. Adrian Smith\n1811 W. Second St., Suite 275\nGrand Island, NE 68803"
+    },
+    "NH-01": {
+      "name": "Rep. Chris Pappas",
+      "office": "District Office (Dover)",
+      "address": "Rep. Chris Pappas\n660 Central Ave, Suite 101\nDover, NH 03820-3491"
+    },
+    "NH-02": {
+      "name": "Rep. Maggie Goodlander",
+      "office": "District Office (Concord)",
+      "address": "Rep. Maggie Goodlander\n18 North Main St, 4th Floor\nConcord, NH 03301"
+    },
+    "NJ-01": {
+      "name": "Rep. Donald Norcross",
+      "office": "District Office (Cherry Hill)",
+      "address": "Rep. Donald Norcross\n10 Melrose Ave., Suite 210\nCherry Hill, NJ 08003"
+    },
+    "NJ-02": {
+      "name": "Rep. Jefferson Van Drew",
+      "office": "District Office (Northfield)",
+      "address": "Rep. Jefferson Van Drew\n1001 Tilton Road, Suite 101\nNorthfield, NJ 08225"
+    },
+    "NJ-03": {
+      "name": "Rep. Herbert C. Conaway, Jr.",
+      "office": "District Office (Trenton)",
+      "address": "Rep. Herbert C. Conaway, Jr.\n4573 S Broad Street\nTrenton, NJ 08620"
+    },
+    "NJ-04": {
+      "name": "Rep. Christopher H. Smith",
+      "office": "District Office (Middletown)",
+      "address": "Rep. Christopher H. Smith\n1715 Highway 35 North, Suite 303\nMiddletown, NJ 07748"
+    },
+    "NJ-05": {
+      "name": "Rep. Josh Gottheimer",
+      "office": "District Office (Newton)",
+      "address": "Rep. Josh Gottheimer\n93 Spring St., Suite 408\nNewton, NJ 07860"
+    },
+    "NJ-06": {
+      "name": "Rep. Frank Pallone, Jr.",
+      "office": "District Office (Long Branch)",
+      "address": "Rep. Frank Pallone, Jr.\n504 Broadway\nLong Branch, NJ 07740"
+    },
+    "NJ-07": {
+      "name": "Rep. Thomas H. Kean, Jr.",
+      "office": "District Office (Mountainside)",
+      "address": "Rep. Thomas H. Kean, Jr.\n1385 US Highway 22 East\nMountainside, NJ 07092"
+    },
+    "NJ-08": {
+      "name": "Rep. Robert Menendez",
+      "office": "District Office (Jersey City)",
+      "address": "Rep. Robert Menendez\n257 Cornelison Avenue, Suite 4408\nJersey City, NJ 07302"
+    },
+    "NJ-09": {
+      "name": "Rep. Nellie Pou",
+      "office": "District Office (Paterson)",
+      "address": "Rep. Nellie Pou\n100 Hamilton Plaza, Suite 1400\nPaterson, NJ 07505"
+    },
+    "NJ-10": {
+      "name": "Rep. LaMonica McIver",
+      "office": "District Office (Newark)",
+      "address": "Rep. LaMonica McIver\n60 Nelson Pl, 14th Floor\nNewark, NJ 07102"
+    },
+    "NJ-11": {
+      "name": "Rep. Analilia Mejia",
+      "office": "District Office (Livingston)",
+      "address": "Rep. Analilia Mejia\n357 S. Livingston Avenue, Suite 201\nLivingston, NJ 07039"
+    },
+    "NJ-12": {
+      "name": "Rep. Bonnie Watson Coleman",
+      "office": "District Office (Ewing)",
+      "address": "Rep. Bonnie Watson Coleman\n850 Bear Tavern Rd., Suite 201\nEwing, NJ 08628"
+    },
+    "NM-01": {
+      "name": "Rep. Melanie A. Stansbury",
+      "office": "District Office (Albuquerque)",
+      "address": "Rep. Melanie A. Stansbury\n6301 Indian School Rd, Suite 420\nAlbuquerque, NM 87110"
+    },
+    "NM-02": {
+      "name": "Rep. Gabe Vasquez",
+      "office": "District Office (Albuquerque)",
+      "address": "Rep. Gabe Vasquez\n201 Unser Blvd. NW, Unit 116\nAlbuquerque, NM 87121"
+    },
+    "NM-03": {
+      "name": "Rep. Teresa Leger Fernandez",
+      "office": "District Office (Gallup)",
+      "address": "Rep. Teresa Leger Fernandez\n207 West Hill Ave., Suite Office 301A\nGallup, NM 87301"
+    },
+    "NV-01": {
+      "name": "Rep. Dina Titus",
+      "office": "District Office (Las Vegas)",
+      "address": "Rep. Dina Titus\n495 South Main St., 3rd Floor\nLas Vegas, NV 89101"
+    },
+    "NV-02": {
+      "name": "Rep. Mark E. Amodei",
+      "office": "District Office (Reno)",
+      "address": "Rep. Mark E. Amodei\n5310 Kietzke Ln., Suite 103\nReno, NV 89511"
+    },
+    "NV-03": {
+      "name": "Rep. Susie Lee",
+      "office": "District Office (Las Vegas)",
+      "address": "Rep. Susie Lee\n7785 W Sahara Ave, Suite 203\nLas Vegas, NV 89117"
+    },
+    "NV-04": {
+      "name": "Rep. Steven Horsford",
+      "office": "District Office (North Las Vegas)",
+      "address": "Rep. Steven Horsford\n2250 N Las Vegas Blvd, Suite 500\nNorth Las Vegas, NV 89030"
+    },
+    "NY-01": {
+      "name": "Rep. Nick LaLota",
+      "office": "District Office (Rocky Point)",
+      "address": "Rep. Nick LaLota\n109 King Road\nRocky Point, NY 11778"
+    },
+    "NY-02": {
+      "name": "Rep. Andrew R. Garbarino",
+      "office": "District Office (Patchogue)",
+      "address": "Rep. Andrew R. Garbarino\n31 Oak Street, Suite 20\nPatchogue, NY 11772"
+    },
+    "NY-03": {
+      "name": "Rep. Thomas R. Suozzi",
+      "office": "District Office (Douglaston)",
+      "address": "Rep. Thomas R. Suozzi\n242-09 Northern Boulevard\nDouglaston, NY 11363"
+    },
+    "NY-04": {
+      "name": "Rep. Laura Gillen",
+      "office": "District Office (Garden City)",
+      "address": "Rep. Laura Gillen\n229 7th St, Suite 102\nGarden City, NY 11530"
+    },
+    "NY-05": {
+      "name": "Rep. Gregory W. Meeks",
+      "office": "District Office (Arverne)",
+      "address": "Rep. Gregory W. Meeks\n67-12 Rockaway Beach Blvd.\nArverne, NY 11692"
+    },
+    "NY-06": {
+      "name": "Rep. Grace Meng",
+      "office": "District Office (Flushing)",
+      "address": "Rep. Grace Meng\n40-13 159th St., Suite A\nFlushing, NY 11358"
+    },
+    "NY-07": {
+      "name": "Rep. Nydia M. Velázquez",
+      "office": "District Office (Brooklyn)",
+      "address": "Rep. Nydia M. Velázquez\n266 Broadway, Suite 201\nBrooklyn, NY 11211"
+    },
+    "NY-08": {
+      "name": "Rep. Hakeem S. Jeffries",
+      "office": "District Office (Brooklyn)",
+      "address": "Rep. Hakeem S. Jeffries\n445 Neptune Ave, 1st Floor, Community Room 2C\nBrooklyn, NY 11224"
+    },
+    "NY-09": {
+      "name": "Rep. Yvette D. Clarke",
+      "office": "District Office (Brooklyn)",
+      "address": "Rep. Yvette D. Clarke\n222 Lenox Rd., Suite Suites 1 & 2\nBrooklyn, NY 11226"
+    },
+    "NY-10": {
+      "name": "Rep. Daniel S. Goldman",
+      "office": "District Office (New York)",
+      "address": "Rep. Daniel S. Goldman\n290 Broadway, Suite 291\nNew York, NY 10007"
+    },
+    "NY-11": {
+      "name": "Rep. Nicole Malliotakis",
+      "office": "District Office (Staten Island)",
+      "address": "Rep. Nicole Malliotakis\n1698 Victory Blvd, Suite 2L\nStaten Island, NY 10314"
+    },
+    "NY-12": {
+      "name": "Rep. Jerrold Nadler",
+      "office": "District Office (New York)",
+      "address": "Rep. Jerrold Nadler\n201 Varick St., Suite 669\nNew York, NY 10014"
+    },
+    "NY-13": {
+      "name": "Rep. Adriano Espaillat",
+      "office": "District Office (New York)",
+      "address": "Rep. Adriano Espaillat\n163 West 125th Street, #508\nNew York, NY 10027"
+    },
+    "NY-14": {
+      "name": "Rep. Alexandria Ocasio-Cortez",
+      "office": "District Office (Bronx)",
+      "address": "Rep. Alexandria Ocasio-Cortez\n1231 Lafayette Ave, Suite L-610\nBronx, NY 10474"
+    },
+    "NY-15": {
+      "name": "Rep. Ritchie Torres",
+      "office": "District Office (Bronx)",
+      "address": "Rep. Ritchie Torres\n540 E Fordham Rd., Suite 2A\nBronx, NY 10458"
+    },
+    "NY-16": {
+      "name": "Rep. George Latimer",
+      "office": "District Office (White Plains)",
+      "address": "Rep. George Latimer\n222 Mamaroneck Ave, Suite 312\nWhite Plains, NY 10605"
+    },
+    "NY-17": {
+      "name": "Rep. Michael Lawler",
+      "office": "District Office (Mahopac)",
+      "address": "Rep. Michael Lawler\n60 McAlpin Ave\nMahopac, NY 10541"
+    },
+    "NY-18": {
+      "name": "Rep. Patrick Ryan",
+      "office": "District Office (Kingston)",
+      "address": "Rep. Patrick Ryan\n307 Wall Street, #6\nKingston, NY 12401"
+    },
+    "NY-19": {
+      "name": "Rep. Josh Riley",
+      "office": "District Office (Binghamton)",
+      "address": "Rep. Josh Riley\n49 Court St, Suite 210\nBinghamton, NY 13901"
+    },
+    "NY-20": {
+      "name": "Rep. Paul Tonko",
+      "office": "District Office (Albany)",
+      "address": "Rep. Paul Tonko\n19 Dove Street, Suite 302\nAlbany, NY 12210"
+    },
+    "NY-21": {
+      "name": "Rep. Elise M. Stefanik",
+      "office": "District Office (Plattsburgh)",
+      "address": "Rep. Elise M. Stefanik\n137 Margaret Street, Suite 100\nPlattsburgh, NY 12901"
+    },
+    "NY-22": {
+      "name": "Rep. John W. Mannion",
+      "office": "District Office (Syracuse)",
+      "address": "Rep. John W. Mannion\n440 South Warren St, Suite 706\nSyracuse, NY 13202"
+    },
+    "NY-23": {
+      "name": "Rep. Nicholas A. Langworthy",
+      "office": "District Office (Williamsville)",
+      "address": "Rep. Nicholas A. Langworthy\n8201 Main Street, Suite 13\nWilliamsville, NY 14221"
+    },
+    "NY-24": {
+      "name": "Rep. Claudia Tenney",
+      "office": "District Office (Oswego)",
+      "address": "Rep. Claudia Tenney\n46 E Bridge Street, Suite 102\nOswego, NY 13126"
+    },
+    "NY-25": {
+      "name": "Rep. Joseph D. Morelle",
+      "office": "District Office (Rochester)",
+      "address": "Rep. Joseph D. Morelle\n255 East Ave., Suite 150\nRochester, NY 14604"
+    },
+    "NY-26": {
+      "name": "Rep. Timothy M. Kennedy",
+      "office": "District Office (Buffalo)",
+      "address": "Rep. Timothy M. Kennedy\n726 Exchange Street, Suite 601\nBuffalo, NY 14210"
+    },
+    "OH-01": {
+      "name": "Rep. Greg Landsman",
+      "office": "District Office (Lebanon)",
+      "address": "Rep. Greg Landsman\n11 S Broadway St, Ste 301\nLebanon, OH 45036"
+    },
+    "OH-02": {
+      "name": "Rep. David J. Taylor",
+      "office": "District Office (Cincinnati)",
+      "address": "Rep. David J. Taylor\n4350 Aicholtz Rd, Suite 110\nCincinnati, OH 45245"
+    },
+    "OH-03": {
+      "name": "Rep. Joyce Beatty",
+      "office": "District Office (Columbus)",
+      "address": "Rep. Joyce Beatty\n471 E. Broad St., Suite 1100\nColumbus, OH 43215"
+    },
+    "OH-04": {
+      "name": "Rep. Jim Jordan",
+      "office": "District Office (Lima)",
+      "address": "Rep. Jim Jordan\n3121 W. Elm Plz.\nLima, OH 45805"
+    },
+    "OH-05": {
+      "name": "Rep. Robert E. Latta",
+      "office": "District Office (Bowling Green)",
+      "address": "Rep. Robert E. Latta\n1045 N. Main St., Suite 6\nBowling Green, OH 43402"
+    },
+    "OH-06": {
+      "name": "Rep. Michael A. Rulli",
+      "office": "District Office (Canfield)",
+      "address": "Rep. Michael A. Rulli\n4137 Boardman-Canfield Road, Suite 106\nCanfield, OH 44406"
+    },
+    "OH-07": {
+      "name": "Rep. Max L. Miller",
+      "office": "Local Office Not Listed (check house.gov)",
+      "address": "Rep. Max L. Miller\n[Local district office not yet listed — look up at house.gov]"
+    },
+    "OH-08": {
+      "name": "Rep. Warren Davidson",
+      "office": "District Office (Liberty Township)",
+      "address": "Rep. Warren Davidson\n4879 Mercedes Drive, Suite A\nLiberty Township, OH 45011"
+    },
+    "OH-09": {
+      "name": "Rep. Marcy Kaptur",
+      "office": "District Office (Toledo)",
+      "address": "Rep. Marcy Kaptur\n1 Maritime Plaza, #600\nToledo, OH 43604"
+    },
+    "OH-10": {
+      "name": "Rep. Michael R. Turner",
+      "office": "District Office (Dayton)",
+      "address": "Rep. Michael R. Turner\n120 W. 3rd St., Suite 305\nDayton, OH 45402"
+    },
+    "OH-11": {
+      "name": "Rep. Shontel M. Brown",
+      "office": "District Office (Cleveland)",
+      "address": "Rep. Shontel M. Brown\n17021 Lorain Avenue\nCleveland, OH 44111"
+    },
+    "OH-12": {
+      "name": "Rep. Troy Balderson",
+      "office": "District Office (Pickerington)",
+      "address": "Rep. Troy Balderson\n12931 Stonecreek Drive\nPickerington, OH 43147"
+    },
+    "OH-13": {
+      "name": "Rep. Emilia Strong Sykes",
+      "office": "District Office (Akron)",
+      "address": "Rep. Emilia Strong Sykes\n121 South Main Street, Suite 107\nAkron, OH 44308"
+    },
+    "OH-14": {
+      "name": "Rep. David P. Joyce",
+      "office": "District Office (Mentor)",
+      "address": "Rep. David P. Joyce\n8500 Station St, Suite 390\nMentor, OH 44060"
+    },
+    "OH-15": {
+      "name": "Rep. Mike Carey",
+      "office": "District Office (Columbus)",
+      "address": "Rep. Mike Carey\n140 E Town St., Suite 1200\nColumbus, OH 43215"
+    },
+    "OK-01": {
+      "name": "Rep. Mark Tedford",
+      "office": "Local Office Not Listed (check house.gov)",
+      "address": "Rep. Mark Tedford\n[Local district office not yet listed — look up at house.gov]"
+    },
+    "OK-02": {
+      "name": "Rep. Josh Brecheen",
+      "office": "District Office (Claremore)",
+      "address": "Rep. Josh Brecheen\n223 W Patti Page Blvd.\nClaremore, OK 74017"
+    },
+    "OK-03": {
+      "name": "Rep. Frank D. Lucas",
+      "office": "District Office (Yukon)",
+      "address": "Rep. Frank D. Lucas\n11528 SW 15th Street, Suite 200\nYukon, OK 73099"
+    },
+    "OK-04": {
+      "name": "Rep. Tom Cole",
+      "office": "District Office (Lawton)",
+      "address": "Rep. Tom Cole\n711 SW. D Ave., Suite 201\nLawton, OK 73501"
+    },
+    "OK-05": {
+      "name": "Rep. Stephanie I. Bice",
+      "office": "District Office (Oklahoma City)",
+      "address": "Rep. Stephanie I. Bice\n101 N Robinson, Suite 1105\nOklahoma City, OK 73102"
+    },
+    "OR-01": {
+      "name": "Rep. Suzanne Bonamici",
+      "office": "District Office (Beaverton)",
+      "address": "Rep. Suzanne Bonamici\n12725 SW Millikan Way, Suite 220\nBeaverton, OR 97005"
+    },
+    "OR-02": {
+      "name": "Rep. Cliff Bentz",
+      "office": "District Office (Medford)",
+      "address": "Rep. Cliff Bentz\n14 N. Central Avenue, Suite 112\nMedford, OR 97501"
+    },
+    "OR-03": {
+      "name": "Rep. Maxine Dexter",
+      "office": "District Office (Portland)",
+      "address": "Rep. Maxine Dexter\n911 NE 11th Ave\nPortland, OR 97232"
+    },
+    "OR-04": {
+      "name": "Rep. Val T. Hoyle",
+      "office": "District Office (Eugene)",
+      "address": "Rep. Val T. Hoyle\n940 Willamette St\nEugene, OR 97401"
+    },
+    "OR-05": {
+      "name": "Rep. Janelle S. Bynum",
+      "office": "District Office (Oregon City)",
+      "address": "Rep. Janelle S. Bynum\n502 7th Street, Suite 203\nOregon City, OR 97045"
+    },
+    "OR-06": {
+      "name": "Rep. Andrea Salinas",
+      "office": "District Office (Tualatin)",
+      "address": "Rep. Andrea Salinas\n18861 SW Martinazzi Avenue, #200\nTualatin, OR 97062"
+    },
+    "PA-01": {
+      "name": "Rep. Brian K. Fitzpatrick",
+      "office": "District Office (Langhorne)",
+      "address": "Rep. Brian K. Fitzpatrick\n1717 Langhorne Newtown Rd., Suite 225\nLanghorne, PA 19047"
+    },
+    "PA-02": {
+      "name": "Rep. Brendan F. Boyle",
+      "office": "District Office (Philadelphia)",
+      "address": "Rep. Brendan F. Boyle\n5675 N. Front St., Suite 180\nPhiladelphia, PA 19120"
+    },
+    "PA-03": {
+      "name": "Rep. Dwight Evans",
+      "office": "District Office (Philadelphia)",
+      "address": "Rep. Dwight Evans\n7174 Ogontz Ave.\nPhiladelphia, PA 19138"
+    },
+    "PA-04": {
+      "name": "Rep. Madeleine Dean",
+      "office": "District Office (Glenside)",
+      "address": "Rep. Madeleine Dean\n115 E Glenside Ave, Suite 1\nGlenside, PA 19038-4618"
+    },
+    "PA-05": {
+      "name": "Rep. Mary Gay Scanlon",
+      "office": "District Office (Chester)",
+      "address": "Rep. Mary Gay Scanlon\n2501 Seaport Drive, Suite BH230\nChester, PA 19013"
+    },
+    "PA-06": {
+      "name": "Rep. Chrissy Houlahan",
+      "office": "District Office (West Chester)",
+      "address": "Rep. Chrissy Houlahan\n709 E. Gay Street, Suite 4\nWest Chester, PA 19380"
+    },
+    "PA-07": {
+      "name": "Rep. Ryan Mackenzie",
+      "office": "District Office (Allentown)",
+      "address": "Rep. Ryan Mackenzie\n1125 S Cedar Crest Blvd, Suite 109 (Bottom Floor)\nAllentown, PA 18103"
+    },
+    "PA-08": {
+      "name": "Rep. Robert P. Bresnahan, Jr.",
+      "office": "District Office (Scotrun)",
+      "address": "Rep. Robert P. Bresnahan, Jr.\n2398 Rt 611, Suite 101\nScotrun, PA 18355"
+    },
+    "PA-09": {
+      "name": "Rep. Daniel Meuser",
+      "office": "District Office (Pottsville)",
+      "address": "Rep. Daniel Meuser\n121 Progress Ave, Suite 110\nPottsville, PA 17901-2968"
+    },
+    "PA-10": {
+      "name": "Rep. Scott Perry",
+      "office": "District Office (Harrisburg)",
+      "address": "Rep. Scott Perry\n800 Corporate Cir, Suite 202\nHarrisburg, PA 17110-9346"
+    },
+    "PA-11": {
+      "name": "Rep. Lloyd Smucker",
+      "office": "District Office (Red Lion)",
+      "address": "Rep. Lloyd Smucker\n100 Redco Ave\nRed Lion, PA 17356-1436"
+    },
+    "PA-12": {
+      "name": "Rep. Summer L. Lee",
+      "office": "District Office (Clairton)",
+      "address": "Rep. Summer L. Lee\n551 Ravensburg Boulevard\nClairton, PA 15025"
+    },
+    "PA-13": {
+      "name": "Rep. John Joyce",
+      "office": "District Office (Altoona)",
+      "address": "Rep. John Joyce\n5414 6th Ave\nAltoona, PA 16602-1203"
+    },
+    "PA-14": {
+      "name": "Rep. Guy Reschenthaler",
+      "office": "District Office (Latrobe)",
+      "address": "Rep. Guy Reschenthaler\n5856 Route 981\nLatrobe, PA 15650"
+    },
+    "PA-15": {
+      "name": "Rep. Glenn Thompson",
+      "office": "District Office (Bellefonte)",
+      "address": "Rep. Glenn Thompson\n3555 Benner Pike., Suite 101\nBellefonte, PA 16823"
+    },
+    "PA-16": {
+      "name": "Rep. Mike Kelly",
+      "office": "District Office (Sharon)",
+      "address": "Rep. Mike Kelly\n33 Chestnut Ave.\nSharon, PA 16146"
+    },
+    "PA-17": {
+      "name": "Rep. Christopher R. Deluzio",
+      "office": "District Office (Monaca)",
+      "address": "Rep. Christopher R. Deluzio\n3468 Brodhead Road, Suite 1\nMonaca, PA 15061"
+    },
+    "PR-AL": {
+      "name": "Rep. Pablo José Hernández",
+      "office": "District Office (Caguas)",
+      "address": "Rep. Pablo José Hernández\nCentro de Bellas Artes, Calle Padial, esquina Calle Ruiz Belvis\nCaguas, PR 00725"
+    },
+    "RI-01": {
+      "name": "Rep. Gabe Amo",
+      "office": "District Office (Pawtucket)",
+      "address": "Rep. Gabe Amo\n1070 Main Street, Suite 300\nPawtucket, RI 02860"
+    },
+    "RI-02": {
+      "name": "Rep. Seth Magaziner",
+      "office": "District Office (Warwick)",
+      "address": "Rep. Seth Magaziner\n935 Jefferson Blvd., Suite 3003\nWarwick, RI 02886"
+    },
+    "SC-01": {
+      "name": "Rep. Nancy Mace",
+      "office": "District Office (Daniel Island)",
+      "address": "Rep. Nancy Mace\n900 Island Park Dr., Suite 260\nDaniel Island, SC 29492"
+    },
+    "SC-02": {
+      "name": "Rep. Joe Wilson",
+      "office": "District Office (West Columbia)",
+      "address": "Rep. Joe Wilson\n1700 Sunset Blvd. (US 378), Suite 1\nWest Columbia, SC 29169"
+    },
+    "SC-03": {
+      "name": "Rep. Sheri Biggs",
+      "office": "District Office (Anderson)",
+      "address": "Rep. Sheri Biggs\n303 West Beltline Blvd\nAnderson, SC 29625"
+    },
+    "SC-04": {
+      "name": "Rep. William R. Timmons IV",
+      "office": "District Office (Greer)",
+      "address": "Rep. William R. Timmons IV\n114 Trade Street\nGreer, SC 29651"
+    },
+    "SC-05": {
+      "name": "Rep. Ralph Norman",
+      "office": "District Office (Rock Hill)",
+      "address": "Rep. Ralph Norman\n516 Oakland Ave\nRock Hill, SC 29730"
+    },
+    "SC-06": {
+      "name": "Rep. James E. Clyburn",
+      "office": "District Office (Columbia)",
+      "address": "Rep. James E. Clyburn\n1225 Lady St., Suite 200\nColumbia, SC 29201"
+    },
+    "SC-07": {
+      "name": "Rep. Russell Fry",
+      "office": "District Office (Florence)",
+      "address": "Rep. Russell Fry\n1831 West Evans Street, Suite 300\nFlorence, SC 29501"
+    },
+    "SD-AL": {
+      "name": "Rep. Dusty Johnson",
+      "office": "District Office (Rapid City)",
+      "address": "Rep. Dusty Johnson\n2525 W Main St, Suite 310\nRapid City, SD 57702-0901"
+    },
+    "TN-01": {
+      "name": "Rep. Diana Harshbarger",
+      "office": "District Office (Kingsport)",
+      "address": "Rep. Diana Harshbarger\n205 Revere Street\nKingsport, TN 37660"
+    },
+    "TN-02": {
+      "name": "Rep. Tim Burchett",
+      "office": "District Office (Knoxville)",
+      "address": "Rep. Tim Burchett\n800 Market St, Suite 110\nKnoxville, TN 37902-2327"
+    },
+    "TN-03": {
+      "name": "Rep. Charles J. \"Chuck\" Fleischmann",
+      "office": "District Office (Athens)",
+      "address": "Rep. Charles J. \"Chuck\" Fleischmann\n6 E. Madison Ave.\nAthens, TN 37303"
+    },
+    "TN-04": {
+      "name": "Rep. Scott DesJarlais",
+      "office": "District Office (Winchester)",
+      "address": "Rep. Scott DesJarlais\n200 S. Jefferson St., Suite 311\nWinchester, TN 37398"
+    },
+    "TN-05": {
+      "name": "Rep. Andrew Ogles",
+      "office": "District Office (Columbia)",
+      "address": "Rep. Andrew Ogles\n22 Public Square, Suite 5\nColumbia, TN 38401"
+    },
+    "TN-06": {
+      "name": "Rep. John W. Rose",
+      "office": "District Office (Gallatin)",
+      "address": "Rep. John W. Rose\n355 N Belvedere Dr, Suite 308\nGallatin, TN 37066-5466"
+    },
+    "TN-07": {
+      "name": "Rep. Matt Van Epps",
+      "office": "District Office (Clarksville)",
+      "address": "Rep. Matt Van Epps\n128 N Second St, Suite 104\nClarksville, TN 37040"
+    },
+    "TN-08": {
+      "name": "Rep. David Kustoff",
+      "office": "District Office (Memphis)",
+      "address": "Rep. David Kustoff\n5900 Poplar Ave., Suite 202\nMemphis, TN 38119"
+    },
+    "TN-09": {
+      "name": "Rep. Steve Cohen",
+      "office": "District Office (Memphis)",
+      "address": "Rep. Steve Cohen\n167 N. Main St., Suite 369\nMemphis, TN 38103"
+    },
+    "TX-01": {
+      "name": "Rep. Nathaniel Moran",
+      "office": "District Office (Texarkana)",
+      "address": "Rep. Nathaniel Moran\n2500 North Robison Rd., Suite 190\nTexarkana, TX 75501"
+    },
+    "TX-02": {
+      "name": "Rep. Dan Crenshaw",
+      "office": "District Office (Kingwood)",
+      "address": "Rep. Dan Crenshaw\n1849 Kingwood Dr., #100\nKingwood, TX 77339"
+    },
+    "TX-03": {
+      "name": "Rep. Keith Self",
+      "office": "District Office (Mckinney)",
+      "address": "Rep. Keith Self\n4500 W. Eldorado Pkwy, Suite 3500\nMckinney, TX 75070"
+    },
+    "TX-04": {
+      "name": "Rep. Pat Fallon",
+      "office": "District Office (Rockwall)",
+      "address": "Rep. Pat Fallon\n6531 Horizon Rd., Suite A\nRockwall, TX 75032"
+    },
+    "TX-05": {
+      "name": "Rep. Lance Gooden",
+      "office": "District Office (Terrell)",
+      "address": "Rep. Lance Gooden\n201 W Nash St., #103\nTerrell, TX 75160"
+    },
+    "TX-06": {
+      "name": "Rep. Jake Ellzey",
+      "office": "District Office (Corsicana)",
+      "address": "Rep. Jake Ellzey\n122 N. Beaton St\nCorsicana, TX 75110"
+    },
+    "TX-07": {
+      "name": "Rep. Lizzie Fletcher",
+      "office": "District Office (Houston)",
+      "address": "Rep. Lizzie Fletcher\n3700 Buffalo Speedway, Suite 610\nHouston, TX 77098"
+    },
+    "TX-08": {
+      "name": "Rep. Morgan Luttrell",
+      "office": "District Office (Magnolia)",
+      "address": "Rep. Morgan Luttrell\n18230 FM 1488, Suite 308\nMagnolia, TX 77354"
+    },
+    "TX-09": {
+      "name": "Rep. Al Green",
+      "office": "District Office (Houston)",
+      "address": "Rep. Al Green\n3003 South Loop West, Suite 460\nHouston, TX 77054"
+    },
+    "TX-10": {
+      "name": "Rep. Michael T. McCaul",
+      "office": "District Office (College Station)",
+      "address": "Rep. Michael T. McCaul\n175 Century Square Drive, Suite 210\nCollege Station, TX 77840"
+    },
+    "TX-11": {
+      "name": "Rep. August Pfluger",
+      "office": "District Office (Killeen)",
+      "address": "Rep. August Pfluger\n505 E Jasper Drive\nKilleen, TX 76541"
+    },
+    "TX-12": {
+      "name": "Rep. Craig A. Goldman",
+      "office": "District Office (Fort Worth)",
+      "address": "Rep. Craig A. Goldman\n306 West Seventh St, Suite 1145\nFort Worth, TX 76102"
+    },
+    "TX-13": {
+      "name": "Rep. Ronny Jackson",
+      "office": "District Office (Denton)",
+      "address": "Rep. Ronny Jackson\n110 W. Hickory Street, Suite 303\nDenton, TX 76201"
+    },
+    "TX-14": {
+      "name": "Rep. Randy K. Weber, Sr.",
+      "office": "District Office (Lake Jackson)",
+      "address": "Rep. Randy K. Weber, Sr.\n122 West Way, Suite 301\nLake Jackson, TX 77566"
+    },
+    "TX-15": {
+      "name": "Rep. Monica De La Cruz",
+      "office": "District Office (George West)",
+      "address": "Rep. Monica De La Cruz\n402 Houston St\nGeorge West, TX 78022"
+    },
+    "TX-16": {
+      "name": "Rep. Veronica Escobar",
+      "office": "District Office (El Paso)",
+      "address": "Rep. Veronica Escobar\n221 N Kansas St, Suite 1500\nEl Paso, TX 79901-1443"
+    },
+    "TX-17": {
+      "name": "Rep. Pete Sessions",
+      "office": "District Office (Lufkin)",
+      "address": "Rep. Pete Sessions\n300 E Shepherd Ave, Suite 210\nLufkin, TX 75902-3252"
+    },
+    "TX-18": {
+      "name": "Rep. Christian D. Menefee",
+      "office": "District Office (Houston)",
+      "address": "Rep. Christian D. Menefee\n15651 North Freeway\nHouston, TX 77090"
+    },
+    "TX-19": {
+      "name": "Rep. Jodey C. Arrington",
+      "office": "District Office (Abilene)",
+      "address": "Rep. Jodey C. Arrington\n500 Chestnut St., Suite 819\nAbilene, TX 79602"
+    },
+    "TX-20": {
+      "name": "Rep. Joaquin Castro",
+      "office": "District Office (San Antonio)",
+      "address": "Rep. Joaquin Castro\n727 E. Cesar E. Chavez Blvd, Suite B-128\nSan Antonio, TX 78206"
+    },
+    "TX-21": {
+      "name": "Rep. Chip Roy",
+      "office": "District Office (Kerrville)",
+      "address": "Rep. Chip Roy\n125 Lehmann Drive, Suite 201\nKerrville, TX 78028"
+    },
+    "TX-22": {
+      "name": "Rep. Troy E. Nehls",
+      "office": "District Office (Fulshear)",
+      "address": "Rep. Troy E. Nehls\n6510 FM 359 S, Suite 200\nFulshear, TX 77441"
+    },
+    "TX-24": {
+      "name": "Rep. Beth Van Duyne",
+      "office": "District Office (Dallas)",
+      "address": "Rep. Beth Van Duyne\n14951 Dallas Pkwy, Unit 830\nDallas, TX 75254"
+    },
+    "TX-25": {
+      "name": "Rep. Roger Williams",
+      "office": "District Office (Cleburne)",
+      "address": "Rep. Roger Williams\n115 S. Main St., Suite 206\nCleburne, TX 76033"
+    },
+    "TX-26": {
+      "name": "Rep. Brandon Gill",
+      "office": "District Office (Flower Mound)",
+      "address": "Rep. Brandon Gill\n600 Parker Square, Suite 205\nFlower Mound, TX 75028"
+    },
+    "TX-27": {
+      "name": "Rep. Michael Cloud",
+      "office": "District Office (Victoria)",
+      "address": "Rep. Michael Cloud\n120 S. Main St., Suite 310\nVictoria, TX 77901"
+    },
+    "TX-28": {
+      "name": "Rep. Henry Cuellar",
+      "office": "District Office (Laredo)",
+      "address": "Rep. Henry Cuellar\n602 E. Calton Rd., Suite 2\nLaredo, TX 78041"
+    },
+    "TX-29": {
+      "name": "Rep. Sylvia R. Garcia",
+      "office": "District Office (Houston)",
+      "address": "Rep. Sylvia R. Garcia\n11811 East Fwy, Suite 430\nHouston, TX 77029-1974"
+    },
+    "TX-30": {
+      "name": "Rep. Jasmine Crockett",
+      "office": "District Office (Dallas)",
+      "address": "Rep. Jasmine Crockett\n1825 Market Center Blvd., Suite 440\nDallas, TX 75207"
+    },
+    "TX-31": {
+      "name": "Rep. John R. Carter",
+      "office": "District Office (Belton)",
+      "address": "Rep. John R. Carter\n2180 North Main Street, Suite #I-10\nBelton, TX 76513"
+    },
+    "TX-32": {
+      "name": "Rep. Julie Johnson",
+      "office": "District Office (Richardson)",
+      "address": "Rep. Julie Johnson\n100 N Central Expy, Suite 602\nRichardson, TX 75080"
+    },
+    "TX-33": {
+      "name": "Rep. Marc A. Veasey",
+      "office": "District Office (Dallas)",
+      "address": "Rep. Marc A. Veasey\n1881 Sylvan Ave., Suite 108\nDallas, TX 75208"
+    },
+    "TX-34": {
+      "name": "Rep. Vicente Gonzalez",
+      "office": "District Office (Kingsville)",
+      "address": "Rep. Vicente Gonzalez\n100 W. King Ave., Suite 106\nKingsville, TX 78363"
+    },
+    "TX-35": {
+      "name": "Rep. Greg Casar",
+      "office": "District Office (Austin)",
+      "address": "Rep. Greg Casar\nAustin\nAustin, TX 78702"
+    },
+    "TX-36": {
+      "name": "Rep. Brian Babin",
+      "office": "District Office (Deer Park)",
+      "address": "Rep. Brian Babin\n203 Ivy Ave., Suite 600\nDeer Park, TX 77536"
+    },
+    "TX-37": {
+      "name": "Rep. Lloyd Doggett",
+      "office": "District Office (Austin)",
+      "address": "Rep. Lloyd Doggett\n300 East 8th St, 7th Floor\nAustin, TX 78701"
+    },
+    "TX-38": {
+      "name": "Rep. Wesley Hunt",
+      "office": "District Office (Houston)",
+      "address": "Rep. Wesley Hunt\n5599 San Felipe St., Suite 950\nHouston, TX 77056"
+    },
+    "UT-01": {
+      "name": "Rep. Blake D. Moore",
+      "office": "District Office (Ogden)",
+      "address": "Rep. Blake D. Moore\n324 25th Street\nOgden, UT 84401"
+    },
+    "UT-02": {
+      "name": "Rep. Celeste Maloy",
+      "office": "District Office (Bountiful)",
+      "address": "Rep. Celeste Maloy\n585 W 500 S, #230\nBountiful, UT 84010"
+    },
+    "UT-03": {
+      "name": "Rep. Mike Kennedy",
+      "office": "District Office (Provo)",
+      "address": "Rep. Mike Kennedy\n3549 N University Ave, Suite 275\nProvo, UT 84604"
+    },
+    "UT-04": {
+      "name": "Rep. Burgess Owens",
+      "office": "District Office (West Jordan)",
+      "address": "Rep. Burgess Owens\n9067 S. 1300 W, Suite 101\nWest Jordan, UT 84088"
+    },
+    "VA-01": {
+      "name": "Rep. Robert J. Wittman",
+      "office": "District Office (Glen Allen)",
+      "address": "Rep. Robert J. Wittman\n4201 Dominion Blvd, Suite 110\nGlen Allen, VA 23060"
+    },
+    "VA-02": {
+      "name": "Rep. Jennifer A. Kiggans",
+      "office": "District Office (Onley)",
+      "address": "Rep. Jennifer A. Kiggans\n25020 Shore Parkway, Suite 1B\nOnley, VA 23418"
+    },
+    "VA-03": {
+      "name": "Rep. Robert C. \"Bobby\" Scott",
+      "office": "District Office (Newport News)",
+      "address": "Rep. Robert C. \"Bobby\" Scott\n2600 Washington Ave., Suite 1010\nNewport News, VA 23607"
+    },
+    "VA-04": {
+      "name": "Rep. Jennifer L. McClellan",
+      "office": "District Office (Richmond)",
+      "address": "Rep. Jennifer L. McClellan\n11 S. 12th Street, Suite 401\nRichmond, VA 23219"
+    },
+    "VA-05": {
+      "name": "Rep. John J. McGuire III",
+      "office": "District Office (Lynchburg)",
+      "address": "Rep. John J. McGuire III\n900 Church St\nLynchburg, VA 24505"
+    },
+    "VA-06": {
+      "name": "Rep. Ben Cline",
+      "office": "District Office (Harrisonburg)",
+      "address": "Rep. Ben Cline\n70 N Mason St, Suite 110\nHarrisonburg, VA 22802-4126"
+    },
+    "VA-07": {
+      "name": "Rep. Eugene Simon Vindman",
+      "office": "District Office (Woodbridge)",
+      "address": "Rep. Eugene Simon Vindman\n2241D Tacketts Mill Dr.\nWoodbridge, VA 22192"
+    },
+    "VA-08": {
+      "name": "Rep. Donald S. Beyer, Jr.",
+      "office": "District Office (Alexandria)",
+      "address": "Rep. Donald S. Beyer, Jr.\n700 N Fairfax St., Suite 510\nAlexandria, VA 22314"
+    },
+    "VA-09": {
+      "name": "Rep. H. Morgan Griffith",
+      "office": "District Office (Abingdon)",
+      "address": "Rep. H. Morgan Griffith\n323 W. Main St.\nAbingdon, VA 24210"
+    },
+    "VA-10": {
+      "name": "Rep. Suhas Subramanyam",
+      "office": "District Office (Leesburg)",
+      "address": "Rep. Suhas Subramanyam\n210 Wirt Street SW, Unit 102\nLeesburg, VA 20175"
+    },
+    "VA-11": {
+      "name": "Rep. James R. Walkinshaw",
+      "office": "District Office (Fairfax)",
+      "address": "Rep. James R. Walkinshaw\n10680 Main Street District, Suite 140\nFairfax, VA 22030"
+    },
+    "VI-AL": {
+      "name": "Rep. Stacey E. Plaskett",
+      "office": "District Office (Frederiksted)",
+      "address": "Rep. Stacey E. Plaskett\n60 King St.\nFrederiksted, VI 00840"
+    },
+    "VT-AL": {
+      "name": "Rep. Becca Balint",
+      "office": "District Office (Brattleboro)",
+      "address": "Rep. Becca Balint\n130 Austine Drive, 2nd Floor\nBrattleboro, VT 05301"
+    },
+    "WA-01": {
+      "name": "Rep. Suzan K. DelBene",
+      "office": "District Office (Bellevue)",
+      "address": "Rep. Suzan K. DelBene\n520 112th Ave NE, Suite 400-C\nBellevue, WA 98004"
+    },
+    "WA-02": {
+      "name": "Rep. Rick Larsen",
+      "office": "District Office (Bellingham)",
+      "address": "Rep. Rick Larsen\n119 N. Commercial St., Suite 275\nBellingham, WA 98225"
+    },
+    "WA-03": {
+      "name": "Rep. Marie Gluesenkamp Perez",
+      "office": "District Office (Kelso)",
+      "address": "Rep. Marie Gluesenkamp Perez\n308 S. Pacific Ave., Suite B\nKelso, WA 98626"
+    },
+    "WA-04": {
+      "name": "Rep. Dan Newhouse",
+      "office": "District Office (Richland)",
+      "address": "Rep. Dan Newhouse\n3100 George Washington Way, #130\nRichland, WA 99354"
+    },
+    "WA-05": {
+      "name": "Rep. Michael Baumgartner",
+      "office": "District Office (Spokane)",
+      "address": "Rep. Michael Baumgartner\n528 E. Spokane Falls Blvd, Suite 115\nSpokane, WA 99202"
+    },
+    "WA-06": {
+      "name": "Rep. Emily Randall",
+      "office": "District Office (Bremerton)",
+      "address": "Rep. Emily Randall\n345 6th St., Suite 500\nBremerton, WA 98337"
+    },
+    "WA-07": {
+      "name": "Rep. Pramila Jayapal",
+      "office": "District Office (Seattle)",
+      "address": "Rep. Pramila Jayapal\n2033 6th Ave., Suite 1011\nSeattle, WA 98121"
+    },
+    "WA-08": {
+      "name": "Rep. Kim Schrier",
+      "office": "District Office (Issaquah)",
+      "address": "Rep. Kim Schrier\n22500 SE 64th Pl, Suite 226\nIssaquah, WA 98027-7900"
+    },
+    "WA-09": {
+      "name": "Rep. Adam Smith",
+      "office": "District Office (Kent)",
+      "address": "Rep. Adam Smith\n6811 S. 204th Street, Suite 360\nKent, WA 98032"
+    },
+    "WA-10": {
+      "name": "Rep. Marilyn Strickland",
+      "office": "District Office (Lakewood)",
+      "address": "Rep. Marilyn Strickland\n6000 Main Street SW, Suite 3B\nLakewood, WA 98499"
+    },
+    "WI-01": {
+      "name": "Rep. Bryan Steil",
+      "office": "District Office (Janesville)",
+      "address": "Rep. Bryan Steil\n20 S Main St, Suite 10\nJanesville, WI 53545-3959"
+    },
+    "WI-02": {
+      "name": "Rep. Mark Pocan",
+      "office": "District Office (Madison)",
+      "address": "Rep. Mark Pocan\n10 E. Doty St., Suite 405\nMadison, WI 53703"
+    },
+    "WI-03": {
+      "name": "Rep. Derrick Van Orden",
+      "office": "District Office (La Crosse)",
+      "address": "Rep. Derrick Van Orden\n210 7th St S, Suite 204\nLa Crosse, WI 54601"
+    },
+    "WI-04": {
+      "name": "Rep. Gwen Moore",
+      "office": "District Office (Milwaukee)",
+      "address": "Rep. Gwen Moore\n250 East Wisconsin, Suite 950\nMilwaukee, WI 53202"
+    },
+    "WI-05": {
+      "name": "Rep. Scott Fitzgerald",
+      "office": "District Office (Oconomowoc)",
+      "address": "Rep. Scott Fitzgerald\n175 E Wisconsin Ave, H (2nd Floor)\nOconomowoc, WI 53066"
+    },
+    "WI-06": {
+      "name": "Rep. Glenn Grothman",
+      "office": "District Office (Fond du Lac)",
+      "address": "Rep. Glenn Grothman\n525 N Peters Ave, Suite 700\nFond du Lac, WI 54937"
+    },
+    "WI-07": {
+      "name": "Rep. Thomas P. Tiffany",
+      "office": "District Office (Wausau)",
+      "address": "Rep. Thomas P. Tiffany\n2620 Stewart Avenue, Suite 312\nWausau, WI 54401"
+    },
+    "WI-08": {
+      "name": "Rep. Tony Wied",
+      "office": "District Office (De Pere)",
+      "address": "Rep. Tony Wied\n1702 Scheuring Rd, Suite B\nDe Pere, WI 54115"
+    },
+    "WV-01": {
+      "name": "Rep. Carol D. Miller",
+      "office": "District Office (Charleston)",
+      "address": "Rep. Carol D. Miller\n3 Tennessee Ave\nCharleston, WV 25302"
+    },
+    "WV-02": {
+      "name": "Rep. Riley M. Moore",
+      "office": "District Office (Morgantown)",
+      "address": "Rep. Riley M. Moore\n8 Suburban Ct\nMorgantown, WV 26505"
+    },
+    "WY-AL": {
+      "name": "Rep. Harriet M. Hageman",
+      "office": "District Office (Cheyenne)",
+      "address": "Rep. Harriet M. Hageman\n2120 Capitol Avenue, Suite 8005\nCheyenne, WY 82001"
+    }
+  }
+}

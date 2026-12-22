@@ -1,0 +1,12 @@
+# Generated test PDFs
+*.pdf
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Python cache (from running build-data.py)
+__pycache__/
+*.pyc
+

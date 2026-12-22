@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Civic Crafts — Local PDF Postcard Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-block">
+        <span class="eyebrow">DIY Constituent Mail</span>
+        <h1>Civic Crafts <span class="title-sub">Local PDF Postcard Generator</span></h1>
+        <p class="subtitle">
+          Pick a cartoon (or draw your own), look up your U.S. Senators and Representative by ZIP code,
+          write a note, and download a print-ready 2-page US Letter PDF postcard (6&Prime; &times; 4.25&Prime;)
+          aligned for duplex cardstock printing or cereal-box crafting.
+        </p>
+      </div>
+      <div class="privacy-badge" role="note" aria-label="Privacy guarantee">
+        <strong>100% Local &amp; Private</strong>
+        <span>Runs entirely in your browser. No text, ZIP codes, addresses, or PDFs are ever sent to a server.</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <form id="postcard-form" class="builder-column" novalidate>
+      <!-- Step 1: Front Artwork -->
+      <section class="panel" aria-labelledby="step1-heading">
+        <div class="panel-header">
+          <span class="step-pill">Step 1</span>
+          <h2 id="step1-heading">Choose Front Artwork</h2>
+        </div>
+        <p class="panel-hint">Select a political cartoon for Page 1 (Front), or pick the blank frame to sketch your own.</p>
+
+        <div class="card-grid" role="radiogroup" aria-labelledby="step1-heading">
+          <label class="art-card is-selected">
+            <input type="radio" name="artwork" value="barn-door.jpg" data-title="Closing the Barn Door (40 Years Technical Debt)" checked>
+            <div class="art-thumb">
+              <img src="images/barn-door.jpg" alt="Closing the Barn Door (40 Years Technical Debt)" loading="eager">
+              <div class="img-fallback" hidden>
+                <span class="fallback-icon" aria-hidden="true">&#9998;</span>
+                <span class="fallback-title">Closing the Barn Door</span>
+                <span class="fallback-file">images/barn-door.jpg</span>
+              </div>
+            </div>
+            <span class="art-label">Closing the Barn Door (40 Years Technical Debt)</span>
+          </label>
+
+          <label class="art-card">
+            <input type="radio" name="artwork" value="woodpecker.jpg" data-title="Woodpecker &amp; Civilization">
+            <div class="art-thumb">
+              <img src="images/woodpecker.jpg" alt="Woodpecker and Civilization" loading="lazy">
+              <div class="img-fallback" hidden>
+                <span class="fallback-icon" aria-hidden="true">&#9998;</span>
+                <span class="fallback-title">Woodpecker &amp; Civilization</span>
+                <span class="fallback-file">images/woodpecker.jpg</span>
+              </div>
+            </div>
+            <span class="art-label">Woodpecker &amp; Civilization</span>
+          </label>
+
+          <label class="art-card">
+            <input type="radio" name="artwork" value="xray.jpg" data-title="Diagnosing the Decades (X-Ray)">
+            <div class="art-thumb">
+              <img src="images/xray.jpg" alt="Diagnosing the Decades (X-Ray)" loading="lazy">
+              <div class="img-fallback" hidden>
+                <span class="fallback-icon" aria-hidden="true">&#9998;</span>
+                <span class="fallback-title">Diagnosing the Decades (X-Ray)</span>
+                <span class="fallback-file">images/xray.jpg</span>
+              </div>
+            </div>
+            <span class="art-label">Diagnosing the Decades (X-Ray)</span>
+          </label>
+
+          <label class="art-card">
+            <input type="radio" name="artwork" value="termite.jpg" data-title="The Termite Inspection">
+            <div class="art-thumb">
+              <img src="images/termite.jpg" alt="The Termite Inspection" loading="lazy">
+              <div class="img-fallback" hidden>
+                <span class="fallback-icon" aria-hidden="true">&#9998;</span>
+                <span class="fallback-title">The Termite Inspection</span>
+                <span class="fallback-file">images/termite.jpg</span>
+              </div>
+            </div>
+            <span class="art-label">The Termite Inspection</span>
+          </label>
+
+          <label class="art-card">
+            <input type="radio" name="artwork" value="rug.jpg" data-title="Sweeping It Under the Rug">
+            <div class="art-thumb">
+              <img src="images/rug.jpg" alt="Sweeping It Under the Rug" loading="lazy">
+              <div class="img-fallback" hidden>
+                <span class="fallback-icon" aria-hidden="true">&#9998;</span>
+                <span class="fallback-title">Sweeping It Under the Rug</span>
+                <span class="fallback-file">images/rug.jpg</span>
+              </div>
+            </div>
+            <span class="art-label">Sweeping It Under the Rug</span>
+          </label>
+
+          <label class="art-card">
+            <input type="radio" name="artwork" value="blank" data-title="Blank Template (Draw Your Own!)">
+            <div class="art-thumb blank-thumb">
+              <div class="blank-sketch-box">
+                <span class="blank-icon" aria-hidden="true">&#9999;</span>
+                <span>Draw Your Own Cartoon!</span>
+              </div>
+            </div>
+            <span class="art-label">Blank Template (Draw Your Own!)</span>
+          </label>
+        </div>
+      </section>
+
+      <!-- Step 2: Recipient & Return Addresses -->
+      <section class="panel" aria-labelledby="step2-heading">
+        <div class="panel-header">
+          <span class="step-pill">Step 2</span>
+          <h2 id="step2-heading">Address Your Postcard</h2>
+        </div>
+
+        <div class="zip-lookup-box">
+          <label for="zip-input" class="field-label">Local ZIP-Code Lookup <span class="label-optional">(Optional Helper)</span></label>
+          <p class="field-help">
+            Look up your U.S. Senators and Representative locally in your browser to auto-fill their district office address.
+          </p>
+          <div class="zip-row">
+            <input
+              type="text"
+              id="zip-input"
+              name="zip"
+              inputmode="numeric"
+              maxlength="10"
+              placeholder="e.g. 01852"
+              aria-describedby="zip-status"
+            >
+            <button type="button" id="zip-lookup-btn" class="btn btn-secondary">Find Representatives</button>
+          </div>
+          <div id="zip-status" class="zip-status" role="status" aria-live="polite" hidden></div>
+          <div id="rep-results" class="rep-results" hidden></div>
+        </div>
+
+        <div class="form-group">
+          <label for="recipient-address" class="field-label">Representative / Recipient Address</label>
+          <p class="field-help">
+            Use a local <strong>district office</strong> address rather than Washington, D.C. Need to verify?
+            Check <a href="https://www.house.gov/representatives/find-your-representative" target="_blank" rel="noopener noreferrer">house.gov</a>
+            or <a href="https://www.senate.gov/senators/senators-contact.htm" target="_blank" rel="noopener noreferrer">senate.gov</a>.
+          </p>
+          <textarea
+            id="recipient-address"
+            rows="4"
+            placeholder="Rep. / Sen. Full Name&#10;123 Main Street, Suite 400&#10;Your City, ST 00000"
+          ></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="sender-address" class="field-label">Sender Return Address <span class="label-optional">(Optional — top-left of back)</span></label>
+          <p class="field-help">
+            Including your name and local street address lets staffers confirm you are a constituent in their district.
+          </p>
+          <textarea
+            id="sender-address"
+            rows="3"
+            placeholder="Your Name&#10;456 Elm Street&#10;Your City, ST 00000"
+          ></textarea>
+        </div>
+      </section>
+
+      <!-- Step 3: Custom Message & Download -->
+      <section class="panel" aria-labelledby="step3-heading">
+        <div class="panel-header">
+          <span class="step-pill">Step 3</span>
+          <h2 id="step3-heading">Write Message &amp; Download PDF</h2>
+        </div>
+
+        <div class="starter-box">
+          <span class="starter-heading">Starter templates (click to populate, then personalize):</span>
+          <div class="starter-buttons">
+            <button type="button" class="chip-btn" data-template="legacy-debt">
+              Focus on legacy debt, not banning AI tools
+            </button>
+            <button type="button" class="chip-btn" data-template="modernize-infra">
+              Modernize aging infrastructure
+            </button>
+            <button type="button" class="chip-btn" data-template="blank-signoff">
+              Short blank sign-off
+            </button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <div class="label-row">
+            <label for="custom-message" class="field-label">Custom Message <span class="label-optional">(or leave blank to handwrite)</span></label>
+            <span id="char-counter" class="char-counter" aria-live="polite">0 / 420 chars</span>
+          </div>
+          <textarea
+            id="custom-message"
+            rows="6"
+            placeholder="Write a concise, personal constituent message here, or leave blank to write by hand after printing..."
+          ></textarea>
+          <p id="char-warning" class="char-warning" hidden>
+            Over the recommended 420-character soft limit — text size will shrink slightly to fit the postcard column.
+          </p>
+        </div>
+
+        <div class="action-bar">
+          <button type="button" id="download-pdf-btn" class="btn btn-primary">
+            Download Print-Ready PDF
+          </button>
+          <p id="pdf-status" class="pdf-status" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+    </form>
+
+    <!-- Instructions / Craft Guide Column -->
+    <aside class="instructions-column" aria-labelledby="craft-guide-heading">
+      <div class="panel craft-panel">
+        <h2 id="craft-guide-heading">Civic Crafts: Supplies &amp; How to Make It</h2>
+        <p class="craft-intro">
+          Your downloaded PDF contains a centered <strong>6&Prime; &times; 4.25&Prime;</strong> USPS-sized postcard
+          on two US Letter (8.5&Prime; &times; 11&Prime;) pages so front and back line up cleanly.
+        </p>
+
+        <div class="craft-block">
+          <h3>Supplies Needed</h3>
+          <ul class="craft-list">
+            <li>Home or library printer</li>
+            <li>Plain letter paper <em>or</em> 80–110 lb matte cardstock</li>
+            <li>Empty cereal box or thin cardboard <em>(if using plain paper)</em></li>
+            <li>Scissors or paper trimmer</li>
+            <li><strong>Glue stick</strong> <em>(for cardboard backing)</em></li>
+            <li>Pen &amp; a USPS Postcard stamp <em>(or Forever stamp if extra thick)</em></li>
+          </ul>
+        </div>
+
+        <div class="craft-block option-card">
+          <h3>Option A — Direct Print on Cardstock</h3>
+          <ol class="craft-steps">
+            <li>Load <strong>80–110 lb matte/uncoated cardstock</strong> (USPS postcard thickness: <code>0.007&Prime;–0.016&Prime;</code>).</li>
+            <li>In your print dialog, set Scale to <strong>100% / Actual Size</strong> (do <em>not</em> select &ldquo;Fit to Page&rdquo;).</li>
+            <li>Enable <strong>Two-Sided / Duplex</strong> printing and choose <strong>Flip on Long Edge</strong>.</li>
+            <li>Cut neatly along the light gray dashed 6&Prime; &times; 4.25&Prime; border.</li>
+          </ol>
+        </div>
+
+        <div class="craft-block option-card">
+          <h3>Option B — Plain Paper + Cereal Box</h3>
+          <ol class="craft-steps">
+            <li>Print Page 1 and Page 2 single-sided on regular plain paper at <strong>100% / Actual Size</strong>.</li>
+            <li>Cut out both pages along the dashed crop lines, plus a matching <strong>6&Prime; &times; 4.25&Prime;</strong> rectangle of thin cardboard (an empty cereal, cracker, or pasta box works great).</li>
+            <li>Coat the cardboard evenly with a <strong>glue stick</strong> (avoid liquid white glue, which wrinkles paper) and press the front and back sheets onto opposite sides.</li>
+            <li>Press flat under a heavy book for <strong>10 minutes</strong> before mailing.</li>
+          </ol>
+        </div>
+
+        <div class="craft-block mailing-note">
+          <h3>Why Send to a Local District Office?</h3>
+          <p>
+            Mail addressed to Capitol Hill in Washington, D.C. undergoes off-site security irradiation that can delay delivery by <strong>several weeks</strong>.
+            Sending your postcard to a local <strong>district or state office</strong> delivers it in days—and local constituent-services staffers log, tally, and report physical postcards directly to the member.
+          </p>
+          <p class="stamp-tip">
+            <strong>Stamp tip:</strong> Standard cardstock postcards use a USPS Postcard Stamp. If your cereal-box cardboard is stiffer or thicker than <code>0.016&Prime;</code>, put a standard <strong>Forever Stamp</strong> on it so it sails through sorting!
+          </p>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>
+        Civic Crafts &bull; Zero tracking, zero cookies, 100% client-side PDF generation.
+        Congressional office data derived from public-domain (CC0) datasets.
+      </p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
