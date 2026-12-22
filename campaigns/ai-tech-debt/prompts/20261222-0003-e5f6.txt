@@ -1,0 +1,6 @@
+label: Short sign-off
+
+Please fix the underlying systems instead of shooting the messenger.
+
+Sincerely,
+[Your Name]

@@ -3,9 +3,10 @@
 build-campaigns.py — Zero-network campaign compiler for Civic Crafts.
 
 Scans campaigns/*/campaign.json, auto-discovers images in campaigns/<id>/images/,
-compiles per-file prompts from campaigns/<id>/prompts/*.json (handling non-destructive
---edit-<hex>.json replacements), updates each campaign's compiled campaign.json,
-and rebuilds campaigns/index.json. Never touches data/ or makes network calls.
+compiles per-file plain-text prompts from campaigns/<id>/prompts/*.txt (handling
+non-destructive --edit-<hex>.txt replacements), updates each campaign's compiled
+campaign.json, and rebuilds campaigns/index.json. Never touches data/ or makes
+network calls.
 """
 
 import json
@@ -18,6 +19,7 @@ INDEX_PATH = CAMPAIGNS_DIR / "index.json"
 IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".webp"}
 MAX_RECOMMENDED_BYTES = 1_048_576  # 1 MiB
 PREFERRED_DEFAULT = "ai-tech-debt"
+HEADER_LINE_RE = re.compile(r"^([a-zA-Z0-9_-]+)\s*:\s*(.*)$")
 
 
 def humanize_filename(filename: str) -> str:
@@ -26,10 +28,57 @@ def humanize_filename(filename: str) -> str:
     return " ".join(w.capitalize() for w in words if w) or filename
 
 
+def parse_prompt_txt(prompt_file: Path) -> dict:
+    """
+    Parse a plain-text prompt file:
+      label: Short button label
+      replaces: optional-original.txt
+
+      Message body (everything after the first blank line).
+
+    Falls back to a humanized filename for label and the whole file as text
+    if no header block is present.
+    """
+    raw = prompt_file.read_text(encoding="utf-8").replace("\r\n", "\n").replace("\r", "\n")
+
+    headers = {}
+    body = raw
+
+    if "\n\n" in raw:
+        header_block, rest = raw.split("\n\n", 1)
+        header_lines = [line.strip() for line in header_block.split("\n") if line.strip()]
+        parsed = {}
+        all_header_lines = bool(header_lines)
+        for line in header_lines:
+            match = HEADER_LINE_RE.match(line)
+            if not match:
+                all_header_lines = False
+                break
+            parsed[match.group(1).lower()] = match.group(2).strip()
+
+        if all_header_lines and ("label" in parsed or "replaces" in parsed):
+            headers = parsed
+            body = rest
+
+    label = headers.get("label", "").strip() or humanize_filename(prompt_file.name)
+    replaces = headers.get("replaces", "").strip()
+    text = body.strip("\n")
+
+    entry = {
+        "file": prompt_file.name,
+        "label": label,
+        "text": text,
+    }
+    if replaces:
+        entry["replaces"] = replaces
+    return entry
+
+
 def compile_prompts(folder: Path, replacement_notes: list) -> tuple[list[dict], int]:
     """
-    Read campaigns/<id>/prompts/*.json, detect "replaces" links, exclude superseded
-    originals from the compiled output while keeping all files on disk.
+    Read campaigns/<id>/prompts/*.txt, detect replaces: links, exclude superseded
+    originals from the compiled output while keeping all files on disk, and report
+    both individual replacements and competing edits targeting the same original.
     """
     prompts_dir = folder / "prompts"
     if not prompts_dir.is_dir():
@@ -38,43 +87,36 @@ def compile_prompts(folder: Path, replacement_notes: list) -> tuple[list[dict], 
     loaded = []
     files_present = set()
 
-    for prompt_file in sorted(prompts_dir.glob("*.json"), key=lambda p: p.name.lower()):
+    for prompt_file in sorted(prompts_dir.glob("*.txt"), key=lambda p: p.name.lower()):
         if not prompt_file.is_file():
             continue
         try:
-            with prompt_file.open("r", encoding="utf-8") as fh:
-                pdata = json.load(fh)
-        except (OSError, json.JSONDecodeError) as exc:
-            print(f"WARNING: Skipping invalid prompt file {prompt_file.relative_to(ROOT_DIR)}: {exc}")
+            entry = parse_prompt_txt(prompt_file)
+        except OSError as exc:
+            print(f"WARNING: Skipping unreadable prompt file {prompt_file.relative_to(ROOT_DIR)}: {exc}")
             continue
-
-        if not isinstance(pdata, dict):
-            continue
-
-        label = str(pdata.get("label") or "").strip()
-        text = str(pdata.get("text") or "").strip()
-        replaces = str(pdata.get("replaces") or "").strip()
-
-        entry = {
-            "file": prompt_file.name,
-            "label": label,
-            "text": text,
-        }
-        if replaces:
-            entry["replaces"] = replaces
 
         loaded.append(entry)
         files_present.add(prompt_file.name)
 
     superseded = set()
     replacement_count = 0
+    editors_by_target: dict[str, list[str]] = {}
 
     for entry in loaded:
         target = entry.get("replaces")
-        if target and target in files_present and target != entry["file"]:
-            superseded.add(target)
-            replacement_count += 1
-            replacement_notes.append(f"NOTE: {entry['file']} replaces {target}")
+        if target and target != entry["file"]:
+            editors_by_target.setdefault(target, []).append(entry["file"])
+            if target in files_present:
+                superseded.add(target)
+                replacement_count += 1
+                replacement_notes.append(f"NOTE: {entry['file']} replaces {target}")
+
+    for target, editors in sorted(editors_by_target.items()):
+        if len(editors) > 1:
+            replacement_notes.append(
+                f"NOTE: Competing edits for {target}: {', '.join(editors)}"
+            )
 
     active_prompts = [entry for entry in loaded if entry["file"] not in superseded]
     return active_prompts, replacement_count

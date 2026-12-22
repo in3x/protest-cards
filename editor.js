@@ -94,12 +94,23 @@
     const dd = String(now.getDate()).padStart(2, "0");
     const hh = String(now.getHours()).padStart(2, "0");
     const mi = String(now.getMinutes()).padStart(2, "0");
-    return `${yyyy}${mm}${dd}-${hh}${mi}-${randomHex4()}.json`;
+    return `${yyyy}${mm}${dd}-${hh}${mi}-${randomHex4()}.txt`;
   }
 
   function makeEditPromptFilename(originalFile) {
-    const stem = String(originalFile || "prompt").replace(/\.json$/i, "");
-    return `${stem}--edit-${randomHex4()}.json`;
+    const stem = String(originalFile || "prompt").replace(/\.(txt|json)$/i, "");
+    return `${stem}--edit-${randomHex4()}.txt`;
+  }
+
+  function formatPromptTxt(label, text, replaces) {
+    const cleanLabel = String(label || "").replace(/[\r\n]+/g, " ").trim();
+    const cleanText = String(text || "").replace(/\r\n/g, "\n").replace(/\r/g, "\n").replace(/^\n+|\n+$/g, "");
+    const headerLines = [`label: ${cleanLabel}`];
+    if (replaces) {
+      const cleanReplaces = String(replaces).trim().replace(/\.json$/i, ".txt");
+      headerLines.push(`replaces: ${cleanReplaces}`);
+    }
+    return `${headerLines.join("\n")}\n\n${cleanText}\n`;
   }
 
   function isPromptEdited(item) {
@@ -681,16 +692,13 @@
         const cleanText = (p.text || "").trim();
         if (!cleanLabel && !cleanText) return;
 
-        const filename = p.file || makeNewPromptFilename();
-        const promptPayload = {
-          label: cleanLabel || `Starter Message ${idx + 1}`,
-          text: cleanText,
-        };
-        zip.file(`${baseFolder}/prompts/${filename}`, JSON.stringify(promptPayload, null, 2) + "\n");
+        const filename = (p.file || makeNewPromptFilename()).replace(/\.json$/i, ".txt");
+        const content = formatPromptTxt(cleanLabel || `Starter Message ${idx + 1}`, cleanText, "");
+        zip.file(`${baseFolder}/prompts/${filename}`, content);
         exportedCount += 1;
       });
     } else {
-      // Edit Existing Campaign mode: ONLY new/resized images and new or edited prompts/*.json
+      // Edit Existing Campaign mode: ONLY new/resized images and new or edited prompts/*.txt
       // Never overwrite campaign.json so unzipping cannot clobber other contributors' work.
       const newImages = images.filter((img) => img.isNew);
       for (const img of newImages) {
@@ -704,23 +712,16 @@
         if (!cleanLabel && !cleanText) return;
 
         if (p.isNew) {
-          const filename = p.file || makeNewPromptFilename();
-          const promptPayload = {
-            label: cleanLabel || `Starter Message ${idx + 1}`,
-            text: cleanText,
-          };
-          zip.file(`${baseFolder}/prompts/${filename}`, JSON.stringify(promptPayload, null, 2) + "\n");
+          const filename = (p.file || makeNewPromptFilename()).replace(/\.json$/i, ".txt");
+          const content = formatPromptTxt(cleanLabel || `Starter Message ${idx + 1}`, cleanText, "");
+          zip.file(`${baseFolder}/prompts/${filename}`, content);
           exportedCount += 1;
         } else if (isPromptEdited(p)) {
           if (!p.editFilename) {
             p.editFilename = makeEditPromptFilename(p.file);
           }
-          const promptPayload = {
-            label: cleanLabel || `Starter Message ${idx + 1}`,
-            text: cleanText,
-            replaces: p.file,
-          };
-          zip.file(`${baseFolder}/prompts/${p.editFilename}`, JSON.stringify(promptPayload, null, 2) + "\n");
+          const content = formatPromptTxt(cleanLabel || `Starter Message ${idx + 1}`, cleanText, p.file);
+          zip.file(`${baseFolder}/prompts/${p.editFilename}`, content);
           exportedCount += 1;
         }
       });

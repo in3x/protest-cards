@@ -33,17 +33,17 @@
   ],
   "prompts": [
     {
-      "file": "20261222-0001-a1b2.json",
+      "file": "20261222-0001-a1b2.txt",
       "label": "Focus on legacy debt, not banning AI",
       "text": "As a constituent, I urge you to focus oversight on modernizing legacy infrastructure and fixing decades of technical debt—not blaming the AI tools that are exposing it."
     },
     {
-      "file": "20261222-0002-c3d4.json",
+      "file": "20261222-0002-c3d4.txt",
       "label": "Modernize aging infrastructure",
       "text": "Please prioritize funding and accountability for aging public and critical systems so we fix root causes rather than regulating the warning lights."
     },
     {
-      "file": "20261222-0003-e5f6.json",
+      "file": "20261222-0003-e5f6.txt",
       "label": "Short sign-off",
       "text": "Please fix the underlying systems instead of shooting the messenger.\n\nSincerely,\n[Your Name]"
     }
