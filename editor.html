@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Civic Crafts — Campaign Editor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="editor-page">
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-block">
+        <a href="index.html" class="back-link">&larr; Back to Postcard Maker</a>
+        <h1>Civic Crafts <span class="title-sub">Simple Campaign Editor</span></h1>
+        <p class="subtitle">
+          Add your own cartoons and starter messages, then download a single bundle file to share.
+          Everything runs privately on your computer &mdash; nothing is uploaded anywhere.
+        </p>
+      </div>
+      <div class="privacy-badge" role="note" aria-label="Privacy guarantee">
+        <strong>&#128274; 100% Local &amp; Private</strong>
+        <span>Your photos and notes stay right on your device until you choose to send the downloaded zip file.</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container editor-main">
+    <!-- Mode Switcher & Campaign Details -->
+    <section class="panel editor-panel" aria-labelledby="mode-heading">
+      <h2 id="mode-heading">What would you like to do?</h2>
+
+      <div class="mode-switcher" role="tablist" aria-label="Editor mode">
+        <button
+          type="button"
+          id="mode-edit-btn"
+          class="mode-btn is-active"
+          role="tab"
+          aria-selected="true"
+        >
+          &#9999;&#65039; Edit Existing Campaign
+        </button>
+        <button
+          type="button"
+          id="mode-new-btn"
+          class="mode-btn"
+          role="tab"
+          aria-selected="false"
+        >
+          &#10024; Create New Campaign
+        </button>
+      </div>
+
+      <!-- Existing Campaign Picker (visible in Edit mode) -->
+      <div id="existing-campaign-picker" class="form-group editor-field-group">
+        <label for="existing-campaign-select" class="field-label editor-label">Choose a campaign to edit</label>
+        <select id="existing-campaign-select" class="campaign-select editor-select">
+          <option value="">Loading campaigns...</option>
+        </select>
+        <p id="load-status" class="editor-status" role="status" aria-live="polite"></p>
+      </div>
+
+      <!-- Campaign Title, Slug, Description -->
+      <div class="campaign-meta-fields">
+        <div class="form-group">
+          <label for="campaign-title" class="field-label editor-label">Campaign Title</label>
+          <input
+            type="text"
+            id="campaign-title"
+            class="editor-input"
+            placeholder="e.g. Right to Repair"
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="campaign-slug" class="field-label editor-label">
+            Folder Name <span class="label-optional">(used in the web link &mdash; letters, numbers, and dashes only)</span>
+          </label>
+          <input
+            type="text"
+            id="campaign-slug"
+            class="editor-input"
+            placeholder="e.g. right-to-repair"
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="campaign-desc" class="field-label editor-label">Short Description</label>
+          <textarea
+            id="campaign-desc"
+            class="editor-textarea"
+            rows="2"
+            placeholder="One or two friendly sentences explaining what this postcard campaign is about."
+          ></textarea>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bucket 1: Images & Captions -->
+    <section class="panel editor-panel" aria-labelledby="bucket1-heading">
+      <div class="panel-header">
+        <span class="step-pill">Bucket 1</span>
+        <h2 id="bucket1-heading">Postcard Pictures &amp; Captions</h2>
+      </div>
+      <p class="panel-hint editor-hint">
+        Add cartoons or drawings for the front of the postcard. Large photos are automatically resized so they look great in print.
+      </p>
+
+      <div
+        id="image-dropzone"
+        class="dropzone"
+        role="button"
+        tabindex="0"
+        aria-label="Drag a cartoon here, or click to choose a photo from your computer"
+      >
+        <input
+          type="file"
+          id="image-file-input"
+          accept="image/*"
+          multiple
+          hidden
+        >
+        <div class="dropzone-icon" aria-hidden="true">&#128444;&#65039;</div>
+        <p class="dropzone-title">Drag a cartoon here, or click to choose a photo from your computer.</p>
+        <p class="dropzone-sub">Any photo size is welcome &mdash; we automatically make it print-ready!</p>
+      </div>
+
+      <p id="image-status" class="editor-status" role="status" aria-live="polite"></p>
+
+      <div id="editor-image-grid" class="editor-image-grid">
+        <!-- Populated dynamically -->
+      </div>
+      <p id="empty-images-msg" class="empty-bucket-msg" hidden>
+        No pictures added yet. Drag a cartoon into the box above or click it to pick a photo.
+      </p>
+    </section>
+
+    <!-- Bucket 2: Canned Responses -->
+    <section class="panel editor-panel" aria-labelledby="bucket2-heading">
+      <div class="panel-header">
+        <span class="step-pill">Bucket 2</span>
+        <h2 id="bucket2-heading">Starter Messages (Canned Responses)</h2>
+      </div>
+      <p class="panel-hint editor-hint">
+        These optional starter notes appear as clickable buttons to help families get started writing their postcard.
+      </p>
+
+      <div id="prompts-list" class="prompts-list">
+        <!-- Populated dynamically -->
+      </div>
+
+      <p id="empty-prompts-msg" class="empty-bucket-msg" hidden>
+        No starter messages yet. Click the button below to add one!
+      </p>
+
+      <button type="button" id="add-prompt-btn" class="btn btn-add-item">
+        + Add Another Message
+      </button>
+    </section>
+
+    <!-- Save / Export Bundle -->
+    <section class="panel editor-panel export-panel" aria-labelledby="export-heading">
+      <h2 id="export-heading">Save Your Campaign</h2>
+      <p class="panel-hint editor-hint">
+        When you are happy with your pictures and messages, click below to download one neat <code>.zip</code> file containing everything.
+      </p>
+
+      <button type="button" id="download-bundle-btn" class="btn btn-primary btn-large">
+        &#128230; Download Campaign Bundle (.zip)
+      </button>
+      <p id="export-status" class="editor-status" role="status" aria-live="polite"></p>
+
+      <div id="post-download-box" class="post-download-box" hidden>
+        <h3>&#9989; Your campaign bundle is downloaded! What&rsquo;s next?</h3>
+        <ol class="post-download-steps">
+          <li>Find the downloaded file <strong id="downloaded-filename"></strong> in your computer&rsquo;s Downloads folder.</li>
+          <li>Email or send that single <code>.zip</code> file to the site maintainer.</li>
+          <li>They will unzip it into the site folder, run <code>python3 build-campaigns.py</code>, and publish your campaign!</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>
+        Civic Crafts &bull; Zero tracking, zero uploads, 100% browser-based campaign bundle editor.
+        &bull; <a href="index.html">Back to Postcard Maker</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  <script src="editor.js"></script>
+</body>
+</html>

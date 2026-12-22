@@ -1,0 +1,33 @@
+{
+  "default": "ai-tech-debt",
+  "campaigns": [
+    {
+      "id": "ai-tech-debt",
+      "title": "AI & Legacy Tech Debt",
+      "description": "Focus oversight on fixing decades of technical debt instead of blaming the tools exposing it.",
+      "path": "campaigns/ai-tech-debt",
+      "cards": [
+        {
+          "file": "barn-door.jpg",
+          "label": "Closing the Barn Door (40 Years Technical Debt)"
+        },
+        {
+          "file": "woodpecker.jpg",
+          "label": "Woodpecker & Civilization"
+        },
+        {
+          "file": "xray.jpg",
+          "label": "Diagnosing the Decades (X-Ray)"
+        },
+        {
+          "file": "termite.jpg",
+          "label": "The Termite Inspection"
+        },
+        {
+          "file": "rug.jpg",
+          "label": "Sweeping It Under the Rug"
+        }
+      ]
+    }
+  ]
+}

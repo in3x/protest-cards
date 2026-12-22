@@ -1,0 +1,26 @@
+{
+  "id": "ai-tech-debt",
+  "title": "AI & Legacy Tech Debt",
+  "description": "Focus oversight on fixing decades of technical debt instead of blaming the tools exposing it.",
+  "cardLabels": {
+    "barn-door.jpg": "Closing the Barn Door (40 Years Technical Debt)",
+    "woodpecker.jpg": "Woodpecker & Civilization",
+    "xray.jpg": "Diagnosing the Decades (X-Ray)",
+    "termite.jpg": "The Termite Inspection",
+    "rug.jpg": "Sweeping It Under the Rug"
+  },
+  "prompts": [
+    {
+      "label": "Focus on legacy debt, not banning AI",
+      "text": "As a constituent, I urge you to focus oversight on modernizing legacy infrastructure and fixing decades of technical debt—not blaming the AI tools that are exposing it."
+    },
+    {
+      "label": "Modernize aging infrastructure",
+      "text": "Please prioritize funding and accountability for aging public and critical systems so we fix root causes rather than regulating the warning lights."
+    },
+    {
+      "label": "Short sign-off",
+      "text": "Please fix the underlying systems instead of shooting the messenger.\n\nSincerely,\n[Your Name]"
+    }
+  ]
+}
