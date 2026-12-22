@@ -10,3 +10,5 @@ Thumbs.db
 __pycache__/
 *.pyc
 
+# pi files to ignore 
+.pi/

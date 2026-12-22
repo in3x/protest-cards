@@ -172,7 +172,7 @@
 
     if (!match) {
       showZipMessage(
-        "Please enter a valid 5-digit U.S. ZIP code (for example, <strong>01852</strong> or <strong>90001</strong>).",
+        "Please enter a valid 5-digit U.S. ZIP code (for example, <strong>01234</strong> or <strong>90001</strong>).",
         "is-warning"
       );
       return;
